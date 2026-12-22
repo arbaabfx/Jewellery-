@@ -1,0 +1,406 @@
+{
+ "version": 1,
+ "note": "Sample visuals for a fictional demo. Weights are indicative. Add up to 40 items; every image needs img/<name>.jpg (736px wide) and img/sm/<name>.jpg (480px wide).",
+ "categories": [
+  {
+   "id": "bridal",
+   "label": "Bridal"
+  },
+  {
+   "id": "kundan",
+   "label": "Kundan"
+  },
+  {
+   "id": "temple",
+   "label": "Temple"
+  },
+  {
+   "id": "choker",
+   "label": "Choker"
+  },
+  {
+   "id": "necklace",
+   "label": "Necklace"
+  },
+  {
+   "id": "rings",
+   "label": "Rings"
+  },
+  {
+   "id": "bangles",
+   "label": "Bangles"
+  },
+  {
+   "id": "daily-wear",
+   "label": "Daily wear"
+  }
+ ],
+ "karats": [
+  "24K",
+  "22K",
+  "18K",
+  "Silver"
+ ],
+ "items": [
+  {
+   "sku": "AU-101",
+   "name": "Laurel Diamond Suite",
+   "categories": [
+    "necklace",
+    "bridal"
+   ],
+   "collection": "Diamond Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds",
+   "includes": "Necklace, earrings and bracelet",
+   "approxWeight": "~38 g",
+   "description": "Marquise and pear-cut diamond look, set in 18K gold.",
+   "alt": "Laurel Diamond Suite: necklace, earrings and bracelet, 18K gold + diamonds (sample visual)",
+   "images": {
+    "studio": {
+     "src": "crystal",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  },
+  {
+   "sku": "AU-102",
+   "name": "Heritage Filigree Rani Set",
+   "categories": [
+    "necklace",
+    "bridal"
+   ],
+   "collection": "Heritage Gold",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~58 g",
+   "description": "Hand-finished filigree with a tasselled drop. A classic bridal gold set.",
+   "alt": "Heritage Filigree Rani Set: necklace and earrings, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "gold1",
+     "w": 736,
+     "h": 1097
+    }
+   }
+  },
+  {
+   "sku": "AU-103",
+   "name": "Emerald Halo Suite",
+   "categories": [
+    "necklace",
+    "rings",
+    "bridal"
+   ],
+   "collection": "Diamond Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds + emerald",
+   "includes": "Necklace, earrings and ring",
+   "approxWeight": "~44 g",
+   "description": "Emerald centre stone with a diamond halo, shown with matching ring and earrings.",
+   "alt": "Emerald Halo Suite: necklace, earrings and ring, 18K gold + diamonds + emerald (sample visual)",
+   "images": {
+    "studio": {
+     "src": "emerald",
+     "w": 736,
+     "h": 1220
+    }
+   }
+  },
+  {
+   "sku": "AU-104",
+   "name": "Kamal Lotus Necklace",
+   "categories": [
+    "necklace",
+    "kundan",
+    "temple"
+   ],
+   "collection": "Heritage Gold",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~32 g",
+   "description": "Lotus motifs in ruby-red stones with seed pearl drops.",
+   "alt": "Kamal Lotus Necklace: necklace and earrings, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "lotus",
+     "w": 736,
+     "h": 945
+    }
+   }
+  },
+  {
+   "sku": "AU-105",
+   "name": "Maharani Antique Choker",
+   "categories": [
+    "choker",
+    "temple",
+    "bridal"
+   ],
+   "collection": "Heritage Gold",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Choker with pendant drop",
+   "approxWeight": "~96 g",
+   "description": "Antique-finish wide choker with engraved detail and a pendant drop.",
+   "alt": "Maharani Antique Choker: choker with pendant drop, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "choker",
+     "w": 736,
+     "h": 736
+    }
+   }
+  },
+  {
+   "sku": "AU-106",
+   "name": "Sapphire Teardrop Suite",
+   "categories": [
+    "necklace"
+   ],
+   "collection": "Diamond Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds + sapphire",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~36 g",
+   "description": "Blue sapphire teardrop pendant on a leaf-link diamond necklace.",
+   "alt": "Sapphire Teardrop Suite: necklace and earrings, 18K gold + diamonds + sapphire (sample visual)",
+   "images": {
+    "studio": {
+     "src": "sapphire",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  },
+  {
+   "sku": "AU-107",
+   "name": "Gaja Lakshmi Temple Set",
+   "categories": [
+    "temple",
+    "necklace"
+   ],
+   "collection": "Temple & Kundan",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~64 g",
+   "description": "Temple-style set with elephant motifs, ruby and emerald colours and rice pearls.",
+   "alt": "Gaja Lakshmi Temple Set: necklace and earrings, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "temple",
+     "w": 736,
+     "h": 985
+    }
+   }
+  },
+  {
+   "sku": "AU-108",
+   "name": "Phool Gold Necklace",
+   "categories": [
+    "necklace",
+    "daily-wear"
+   ],
+   "collection": "Heritage Gold",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~28 g",
+   "description": "Floral gold necklace with small drops, easy to wear for festive days.",
+   "alt": "Phool Gold Necklace: necklace and earrings, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "gold2",
+     "w": 736,
+     "h": 805
+    }
+   }
+  },
+  {
+   "sku": "AU-109",
+   "name": "Patti Leaf Necklace Set",
+   "categories": [
+    "necklace",
+    "daily-wear"
+   ],
+   "collection": "Everyday Edit",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~22 g",
+   "description": "Light leaf and flower motifs. A gold set for regular occasions.",
+   "alt": "Patti Leaf Necklace Set: necklace and earrings, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "gold3",
+     "w": 736,
+     "h": 1307
+    }
+   }
+  },
+  {
+   "sku": "AU-110",
+   "name": "Rose Blush Diamond Necklace",
+   "categories": [
+    "necklace",
+    "bridal"
+   ],
+   "collection": "Diamond Edit",
+   "karat": "18K",
+   "metal": "Rose gold + diamonds",
+   "includes": "Necklace",
+   "approxWeight": "~26 g",
+   "description": "Blush and white diamond look in rose gold, with a pink teardrop centre.",
+   "alt": "Rose Blush Diamond Necklace: necklace, 18K rose gold + diamonds (sample visual)",
+   "images": {
+    "studio": {
+     "src": "rosegold",
+     "w": 735,
+     "h": 985
+    }
+   }
+  },
+  {
+   "sku": "AU-111",
+   "name": "Peacock Teal Bridal Set",
+   "categories": [
+    "bridal",
+    "kundan",
+    "bangles",
+    "rings"
+   ],
+   "collection": "Bridal Edit",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace, tikka, earrings, bangles and ring",
+   "approxWeight": "~72 g",
+   "description": "Teal meenakari with kundan and pearls. Shown with matching bangles and ring.",
+   "alt": "Peacock Teal Bridal Set: necklace, tikka, earrings, bangles and ring, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "teal",
+     "w": 736,
+     "h": 1307
+    }
+   }
+  },
+  {
+   "sku": "AU-112",
+   "name": "Blush Kundan Bridal Set",
+   "categories": [
+    "bridal",
+    "kundan",
+    "bangles"
+   ],
+   "collection": "Bridal Edit",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace, tikka, jhumkas and bangles",
+   "approxWeight": "~68 g",
+   "description": "Polki-style kundan with pink drops and pearls, with matching bangles.",
+   "alt": "Blush Kundan Bridal Set: necklace, tikka, jhumkas and bangles, 22K gold (sample visual)",
+   "images": {
+    "studio": {
+     "src": "pinkkundan",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  },
+  {
+   "sku": "AU-113",
+   "name": "Petal Everyday Pendant Set",
+   "categories": [
+    "daily-wear",
+    "necklace"
+   ],
+   "collection": "Everyday Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds",
+   "includes": "Pendant chain and earrings",
+   "approxWeight": "~8.5 g",
+   "description": "Small petal pendant with diamond accents. Light enough for daily wear.",
+   "alt": "Petal Everyday Pendant Set: pendant chain and earrings, 18K gold + diamonds (sample visual)",
+   "images": {
+    "studio": {
+     "src": "minimal",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  },
+  {
+   "sku": "AU-114",
+   "name": "Bridal Wreath Suite",
+   "categories": [
+    "bridal",
+    "necklace",
+    "rings"
+   ],
+   "collection": "Bridal Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds",
+   "includes": "Necklace, earrings, bracelet and ring",
+   "approxWeight": "~62 g",
+   "description": "Wreath-style diamond-look suite with bracelet and ring.",
+   "alt": "Bridal Wreath Suite: necklace, earrings, bracelet and ring, 18K gold + diamonds (sample visual)",
+   "images": {
+    "studio": {
+     "src": "aurora",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  },
+  {
+   "sku": "AU-115",
+   "name": "Ruby Drop Diamond Necklace",
+   "categories": [
+    "necklace",
+    "bridal"
+   ],
+   "collection": "Diamond Edit",
+   "karat": "18K",
+   "metal": "Gold + diamonds + ruby",
+   "includes": "Necklace and earrings",
+   "approxWeight": "~34 g",
+   "description": "Diamond necklace with ruby-red drops, shown on a model.",
+   "alt": "Ruby Drop Diamond Necklace: necklace and earrings, 18K gold + diamonds + ruby (sample visual)",
+   "images": {
+    "model": {
+     "src": "model1",
+     "w": 736,
+     "h": 1040
+    }
+   }
+  },
+  {
+   "sku": "AU-116",
+   "name": "Rani Kundan Set with Bangles",
+   "categories": [
+    "kundan",
+    "bridal",
+    "bangles",
+    "necklace"
+   ],
+   "collection": "Bridal Edit",
+   "karat": "22K",
+   "metal": "Gold",
+   "includes": "Necklace, tikka, jhumkas and bangles",
+   "approxWeight": "~70 g",
+   "description": "Kundan necklace with green and white stones, tikka, jhumkas and gold bangles, shown on a model.",
+   "alt": "Rani Kundan Set with Bangles: necklace, tikka, jhumkas and bangles, 22K gold (sample visual)",
+   "images": {
+    "model": {
+     "src": "model2",
+     "w": 736,
+     "h": 1104
+    }
+   }
+  }
+ ]
+}

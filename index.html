@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelia Fine Jewellery | Gold &amp; Diamond Catalogue (Demo)</title>
+<meta name="description" content="Browse a curated catalogue of bridal, kundan, temple, choker, necklace, ring, bangle and daily-wear jewellery. Check gold and silver rates and enquire on WhatsApp. Fictional concept demo.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f4d3e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aurelia Fine Jewellery (demo)">
+<meta property="og:title" content="Aurelia Fine Jewellery | Browse and enquire on WhatsApp">
+<meta property="og:description" content="Curated gold and diamond designs, today's rates and a WhatsApp-first enquiry. Fictional concept demo.">
+<meta property="og:image" content="img/show2.jpg">
+<meta property="og:image:alt" content="Sample showroom visual with green display niches and a glass counter">
+<meta name="twitter:card" content="summary_large_image">
+<!-- After deploying, change og:image to the full https:// URL of img/show2.jpg and add <link rel="canonical"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Aurelia Fine Jewellery (illustrative demo)","description":"Illustrative demo listing for a fictional concept brand. Not a real business.","telephone":"+919818082060","address":{"@type":"PostalAddress","streetAddress":"Tower Chowk","addressLocality":"Darbhanga","addressRegion":"Bihar","postalCode":"846004","addressCountry":"IN"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:30"}]}</script>
+</head>
+<body>
+<a class="skip" href="#catalogue">Skip to catalogue</a>
+
+<p class="demo-bar" role="note">Concept / Fictional AI Demo. Sample visuals, indicative designs, subject to availability.</p>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Aurelia Fine Jewellery, home"><span class="brand-mark" aria-hidden="true">A</span><span>Aurelia<small>Fine Jewellery</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#catalogue">Catalogue</a><a href="#rates">Rates</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to know more about your designs." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Find the design. Ask on WhatsApp.</h1>
+        <p>Browse a curated range of bridal, kundan, temple and everyday jewellery, then message us the design code. We reply with availability and today's price.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#catalogue">Browse designs</a>
+          <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to see more designs." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+        </div>
+        <p class="fine">Enquiry only. This site does not take online payments.</p>
+      </div>
+      <figure class="hero-fig">
+        <picture>
+          <source srcset="img/sm/gold1.jpg 480w, img/gold1.jpg 736w" sizes="(max-width:820px) 80vw, 420px">
+          <img src="img/sm/gold1.jpg" width="736" height="1097" fetchpriority="high" decoding="async" alt="22K gold filigree necklace and earrings on a cream bust (sample visual)">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Why customers enquire with us">
+    <ul class="wrap trust-list">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>BIS Hallmark</b>Gold jewellery carries a BIS hallmark with a 6-character HUID. Ask for it to be shown on the piece.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/><path d="M18 7v4M6 17v-4"/></svg><span><b>Exchange policy</b>Old-gold exchange terms are explained in store before you decide. Nothing is fixed over chat.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>Enquiry first</b>Final price depends on the day's rate, weight, making charges and GST, confirmed in store.</span></li>
+    </ul>
+  </section>
+
+  <section id="rates" class="band" aria-labelledby="rates-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="rates-h">Gold and silver rates</h2>
+        <div class="seg" role="group" aria-label="Rate unit">
+          <button type="button" class="seg-btn" data-unit="1" aria-pressed="true">Per 1 g</button>
+          <button type="button" class="seg-btn" data-unit="10" aria-pressed="false">Per 10 g</button>
+        </div>
+      </div>
+      <div id="rate-cards" class="rate-grid" aria-live="polite"><p class="muted">Loading rates…</p></div>
+      <p id="rate-meta" class="fine"></p>
+      <p class="fine">Rates are indicative. Final billing depends on making charges, GST, your city's rate and in-store confirmation.</p>
+    </div>
+  </section>
+
+  <section id="catalogue" class="wrap section" aria-labelledby="cat-h">
+    <div class="head">
+      <h2 id="cat-h">Catalogue</h2>
+      <p class="muted">A small selection from a larger collection. Sample visuals, subject to availability.</p>
+    </div>
+    <div class="filters" role="search">
+      <label class="field grow"><span>Search</span><input id="f-q" type="search" placeholder="Name or design code, e.g. AU-102" autocomplete="off" maxlength="60"></label>
+      <label class="field"><span>Karat / metal</span><select id="f-karat"></select></label>
+      <label class="field"><span>Collection</span><select id="f-coll"></select></label>
+      <button id="f-reset" class="btn btn-quiet" type="button">Reset</button>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Category"></div>
+    <p id="count" class="muted count" role="status" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <div id="more" class="more"></div>
+    <noscript><p class="muted">The catalogue needs JavaScript. You can still message us on <a href="https://wa.me/919818082060">WhatsApp</a>.</p></noscript>
+  </section>
+
+  <section id="visit" class="band" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Visit the showroom</h2>
+      <div class="visit-grid">
+        <div class="gallery">
+          <figure>
+            <picture><source srcset="img/sm/show2.jpg 480w, img/show2.jpg 735w" sizes="(max-width:820px) 92vw, 380px"><img src="img/sm/show2.jpg" width="735" height="894" loading="lazy" decoding="async" alt="Showroom interior with arched green display niches, glass counters and white chairs (sample visual)"></picture>
+            <figcaption>Interior, sample visual</figcaption>
+          </figure>
+          <figure>
+            <picture><source srcset="img/sm/show1.jpg 480w, img/show1.jpg 736w" sizes="(max-width:820px) 92vw, 380px"><img src="img/sm/show1.jpg" width="736" height="552" loading="lazy" decoding="async" alt="Showroom counter with jewellery trays and green seating (sample visual)"></picture>
+            <figcaption>Counter area, sample visual</figcaption>
+          </figure>
+          <p class="fine">Exterior photo: add your own shopfront image here.</p>
+        </div>
+        <div class="info">
+          <h3>Aurelia, Tower Chowk</h3>
+          <dl class="facts">
+            <div><dt>Address</dt><dd>Tower Chowk, Darbhanga, Bihar 846004 (sample address)</dd></div>
+            <div><dt>Hours</dt><dd>Open daily, 11:00 AM to 8:30 PM</dd></div>
+            <div><dt>Phone</dt><dd><a data-tel href="tel:+919818082060">+91 98180 82060</a> (demo number)</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn btn-primary" data-tel href="tel:+919818082060">Call</a>
+            <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to visit the showroom. Please share the best time." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-quiet" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tower+Chowk,+Darbhanga,+Bihar" target="_blank" rel="noopener noreferrer">Get directions</a>
+          </div>
+          <div class="map">
+            <iframe title="Map showing Tower Chowk, Darbhanga" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tower+Chowk,+Darbhanga,+Bihar&amp;output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>Scope note.</b> This website is a catalogue and enquiry tool. It has no online payment, cart, login or checkout. Every purchase is confirmed and paid for in store.</p>
+    <p>Aurelia Fine Jewellery is a fictional concept brand used for a design demo. Images are AI-generated or sample visuals and do not guarantee that a piece is in stock. Weights and designs are indicative.</p>
+    <p class="fine">&copy; <span id="yr">2026</span> Aurelia concept demo</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="m-title"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "source": "Sample fallback rates (approximate market level, 8 Dec 2026). Not live.",
+  "lastUpdated": "2026-12-08T12:00:00+05:30",
+  "currency": "INR",
+  "perGram": { "gold24": 13100, "gold22": 12010, "gold18": 9825, "silver": 153 }
+}
