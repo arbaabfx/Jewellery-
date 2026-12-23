@@ -47,7 +47,7 @@ const Rates = (() => {
     if (CONFIG.RATES_ENDPOINT && /^https:\/\//.test(CONFIG.RATES_ENDPOINT)) {
       try { data = await get(CONFIG.RATES_ENDPOINT, 4000); live = true; } catch (e) { console.warn("Live rates failed, using fallback", e); }
     }
-    if (!data) { try { data = await get("data/rates.json", 5000); } catch (e) { console.warn(e); } }
+    if (!data) { try { data = await get("rates.json", 5000); } catch (e) { console.warn(e); } }
     render();
   }
   function render() {
@@ -83,8 +83,8 @@ const Cat = (() => {
   }
   function picture(im, alt, sizes, opt = {}) {
     return h("picture", null,
-      h("source", { type: "image/jpeg", srcset: `img/sm/${im.src}.jpg 480w, img/${im.src}.jpg ${im.w}w`, sizes }),
-      h("img", { src: `img/sm/${im.src}.jpg`, width: im.w, height: im.h, alt, loading: opt.eager ? null : "lazy", decoding: "async", fetchpriority: opt.eager ? "high" : null }));
+      h("source", { type: "image/jpeg", srcset: `${im.src}-sm.jpg 480w, ${im.src}.jpg ${im.w}w`, sizes }),
+      h("img", { src: `${im.src}-sm.jpg`, width: im.w, height: im.h, alt, loading: opt.eager ? null : "lazy", decoding: "async", fetchpriority: opt.eager ? "high" : null }));
   }
   const views = it => Object.keys(it.images);
   const viewLabel = v => v === "model" ? "On model" : "Studio";
@@ -183,7 +183,7 @@ const Cat = (() => {
 
   async function init() {
     try {
-      const r = await fetch("data/products.json"); if (!r.ok) throw new Error(r.status);
+      const r = await fetch("products.json"); if (!r.ok) throw new Error(r.status);
       const j = await r.json();
       const items = (Array.isArray(j.items) ? j.items : []).filter(it => { const v = valid(it); if (!v) console.warn("Skipped invalid item", it && it.sku); return v; }).slice(0, MAX_ITEMS);
       DB = { items, categories: (j.categories || []).filter(c => c && c.id && c.label), karats: (j.karats || ["24K", "22K", "18K", "Silver"]) };
