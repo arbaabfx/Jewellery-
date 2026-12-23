@@ -1,149 +1,1029 @@
-<!doctype html>
-<html lang="en-IN">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aurelia Fine Jewellery | Gold &amp; Diamond Catalogue (Demo)</title>
-<meta name="description" content="Browse a curated catalogue of bridal, kundan, temple, choker, necklace, ring, bangle and daily-wear jewellery. Check gold and silver rates and enquire on WhatsApp. Fictional concept demo.">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0f4d3e">
+<title>Aurelia Fine Jewellery</title>
+<meta name="claude:search" content="Photo-led luxury jewellery showroom website for a fictional Darbhanga brand, with ivory, white and cream, maroon and cocoa colourways. Split hero slider, category tiles, bestsellers slider, searchable catalogue with three-dot menus, zoomable detail view with price breakup, gold estimator, old gold exchange, 11+1 savings plan, private viewing booking, custom design quote and digital locker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Aurelia Fine Jewellery is a fictional concept showroom in Darbhanga, Bihar: hallmarked gold, certified diamonds, itemised prices and bridal viewings. Demo website.">
+<meta name="theme-color" content="#faf6ef">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aurelia Fine Jewellery (demo)">
-<meta property="og:title" content="Aurelia Fine Jewellery | Browse and enquire on WhatsApp">
-<meta property="og:description" content="Curated gold and diamond designs, today's rates and a WhatsApp-first enquiry. Fictional concept demo.">
-<meta property="og:image" content="show2.jpg">
-<meta property="og:image:alt" content="Sample showroom visual with green display niches and a glass counter">
+<meta property="og:title" content="Aurelia Fine Jewellery">
+<meta property="og:description" content="Hallmarked gold, certified diamonds and itemised prices. A fictional luxury jewellery showroom demo.">
+<meta property="og:image" content="model2.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<!-- After deploying, change og:image to the full https:// URL of show2.jpg and add <link rel="canonical"> -->
+<meta name="description" content="Aurelia Fine Jewellery is an illustrative concept showroom in Darbhanga: hallmarked gold, certified diamonds, itemised pricing, gold estimator, old gold exchange and private bridal viewings. Demo only.">
+<meta name="theme-color" content="#120608">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Aurelia Fine Jewellery (demo)"><meta property="og:title" content="Aurelia Fine Jewellery"><meta property="og:description" content="Hallmarked gold and certified diamonds with every rupee itemised. A fictional concept showroom for demonstration."><meta property="og:image" content="model2.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Aurelia Fine Jewellery (illustrative demo)","description":"Illustrative demo listing for a fictional concept brand. Not a real business.","telephone":"+919818082060","address":{"@type":"PostalAddress","streetAddress":"Tower Chowk","addressLocality":"Darbhanga","addressRegion":"Bihar","postalCode":"846004","addressCountry":"IN"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:30"}]}</script>
-</head>
-<body>
-<a class="skip" href="#catalogue">Skip to catalogue</a>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* Aurelia · photo-led luxury storefront · ivory, pearl, maison, cocoa colourways · Cinzel logo, Cormorant hero, Playfair headings, Jost body · split hero slider and tinted bands */
+/* layout: rate ticker, nav with three-dot menu, hero with arch slider, hallmark trust row, category circles, catalogue grid, wedding band, craft, studio tabs, showroom, stories, footer */
+:root{
+  --g:max(16px,env(safe-area-inset-left,0px));
+  /* ivory: cream page, ink buttons, emerald band */
+  --bg:#faf6ef; --bg2:#f1e9dc; --card:rgba(255,255,255,.72); --card2:#ffffff; --fg:#1c1512; --mute:#5d4f48; --line:rgba(28,21,18,.16);
+  --accent:#1c1512; --accent-hi:#7a5c22; --accent-fg:#f7ecc8; --accent-ink:#7a5c22; --gold:#a07c32; --glow:rgba(122,92,34,.28);
+  --panel:#0f3a2d; --panel-fg:#f6ecd2; --panel-mute:#c3d6ca; --panel-gold:#e3c780; --panel-line:rgba(246,236,210,.28); --panel-tint:rgba(255,255,255,.06);
+  --panel-btn:#e3c780; --panel-btn-fg:#1a0a0d; --panel-btn-hi:#f2d99b;
+  --emer:#134d3b; --emer-fg:#f6e9bf; --err:#a3281f;
+  --tk-bg:#120608; --tk-fg:#efe3cf; --tk-mute:#bfb09a; --tk-gold:#dfc07a;
+  --f-logo:"Cinzel","Trajan Pro",Georgia,serif;
+  --f-hero:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --f-head:"Playfair Display","Playfair",Georgia,"Times New Roman",serif;
+  --f-body:"Jost","Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:var(--f-head); --body:var(--f-body);
+  --maxw:1240px; --r:22px;
+  color-scheme:light;
+}
+/* pearl: pure white page with cream bands and espresso buttons */
+:root[data-theme="pearl"]{
+  --bg:#ffffff; --bg2:#f5efe3; --card:rgba(255,255,255,.8); --card2:#ffffff; --fg:#231d19; --mute:#5e524a; --line:rgba(35,29,25,.15);
+  --accent:#3b2d25; --accent-hi:#6b5440; --accent-fg:#fbf3e4; --accent-ink:#6b5236; --gold:#9a7a3a; --glow:rgba(107,82,54,.25);
+  --panel:#efe6d4; --panel-fg:#2b221c; --panel-mute:#5e524a; --panel-gold:#6b5236; --panel-line:rgba(43,34,28,.2); --panel-tint:rgba(43,34,28,.05);
+  --panel-btn:#3b2d25; --panel-btn-fg:#fbf3e4; --panel-btn-hi:#6b5440;
+  --tk-bg:#2b221c; --tk-fg:#f3ead9; --tk-mute:#cbbca6; --tk-gold:#e6c98c;
+}
+/* maison: warm cream with deep maroon blocks */
+:root[data-theme="maison"]{
+  --bg:#f7f0e7; --bg2:#ece0d1; --card:rgba(255,250,244,.78); --card2:#fffaf4; --fg:#2a1a1a; --mute:#66504d; --line:rgba(74,19,29,.18);
+  --accent:#5a1a27; --accent-hi:#7c2a39; --accent-fg:#f8ecdd; --accent-ink:#6b1e2d; --gold:#8f3345; --glow:rgba(90,26,39,.25);
+  --panel:#4a131d; --panel-fg:#f8ecdd; --panel-mute:#e2c9c6; --panel-gold:#e8cc92; --panel-line:rgba(248,236,221,.3); --panel-tint:rgba(255,255,255,.07);
+  --panel-btn:#e8cc92; --panel-btn-fg:#2a0c12; --panel-btn-hi:#f4dfae;
+  --tk-bg:#3a0f18; --tk-fg:#f4e6d6; --tk-mute:#d2b9ae; --tk-gold:#e8cc92;
+}
+/* cocoa: soft cream with chocolate brown */
+:root[data-theme="cocoa"]{
+  --bg:#fbf5ed; --bg2:#f2e6d8; --card:rgba(255,253,250,.78); --card2:#fffdfa; --fg:#3a2a22; --mute:#6a574d; --line:rgba(74,51,40,.18);
+  --accent:#4a3328; --accent-hi:#6e4d3b; --accent-fg:#fbf1e2; --accent-ink:#6e4a35; --gold:#a8763e; --glow:rgba(110,77,59,.25);
+  --panel:#4a3328; --panel-fg:#fbf1e2; --panel-mute:#dcc9b8; --panel-gold:#e9c99c; --panel-line:rgba(251,241,226,.3); --panel-tint:rgba(255,255,255,.07);
+  --panel-btn:#e9c99c; --panel-btn-fg:#2e1f17; --panel-btn-hi:#f3dcb8;
+  --tk-bg:#33231b; --tk-fg:#f6ebdb; --tk-mute:#d3bfaa; --tk-gold:#e9c99c;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.06rem/1.65 var(--f-body);font-variant-numeric:lining-nums;transition:background-color .4s ease,color .4s ease;
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--tk-bg)}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--f-head);font-weight:500;margin:0;text-wrap:balance;overflow-wrap:break-word;min-width:0;line-height:1.05}
+h1 em,h2 em{font-style:italic;color:var(--gold);font-weight:400}
+p{margin:0}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.7rem 1.6rem;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-fg);font:500 .98rem var(--body);letter-spacing:.01em;cursor:pointer;text-decoration:none;transition:transform .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
+.btn:hover{background:var(--accent-hi);border-color:var(--accent-hi);transform:translateY(-1px);box-shadow:0 12px 26px -14px var(--glow)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent-ink);color:var(--accent-ink);background:transparent}
+.btn.wa{background:var(--emer);border-color:var(--emer);color:var(--emer-fg)}
+.btn.wa:hover{background:#1b6a52;border-color:#1b6a52;color:var(--emer-fg)}
+.btn.sm{min-height:42px;padding:.4rem 1.1rem;font-size:.9rem}
+.btn svg{width:18px;height:18px;flex:none}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.js [data-r]:not(.in){opacity:0;transform:translateY(22px)}
+[data-r]{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.note{font-size:.88rem;color:var(--mute)}
+.err{color:var(--err);font-size:.88rem;min-height:1.3em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bleed{margin-inline:calc(-1 * var(--g));padding-inline:var(--g)}
 
-<p class="demo-bar" role="note">Concept / This A demo Or Sample website/visuals, indicative designs, subject to availability.</p>
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--accent);color:var(--accent-fg);padding:.7rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:500}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px)}
+img[data-zoom]{cursor:zoom-in}
+.receipt .badge{margin:.2rem 0 .5rem}
+.look{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.look figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:var(--bg2)}
+.look figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.look img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.look figure:hover img{transform:scale(1.05)}
+.look figcaption{position:absolute;left:12px;bottom:12px;padding:.3rem .8rem;border-radius:999px;background:rgba(14,6,8,.62);color:#f6e9bf;font-size:.82rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
+@media(max-width:820px){.look{grid-template-columns:repeat(2,minmax(0,1fr))}.look figure:first-child{aspect-ratio:4/5}}
+dialog#lb{width:min(980px,calc(100% - 24px))}
+.lbm{padding:1.2rem;display:grid;gap:.8rem}
+.lbvp{aspect-ratio:auto!important;height:min(74svh,820px);background:#0c0406!important}
+.lbvp .pz img{object-fit:contain!important}
 
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Aurelia Fine Jewellery, home"><span class="brand-mark" aria-hidden="true">A</span><span>Aurelia<small>Fine Jewellery</small></span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="#catalogue">Catalogue</a><a href="#rates">Rates</a><a href="#visit">Visit</a>
-    </nav>
-    <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to know more about your designs." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  </div>
-</header>
+/* ticker */
+.ticker{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--tk-bg);color:var(--tk-fg);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.ticker .wrap{display:flex;gap:1.6rem;align-items:center;min-height:38px;overflow-x:auto;scrollbar-width:none;font-size:.86rem;white-space:nowrap}
+.ticker .wrap::-webkit-scrollbar{display:none}
+.ticker b{color:var(--tk-gold);font-weight:500;font-variant-numeric:tabular-nums;margin-left:.35rem}
+.ticker .tag{margin-left:auto;color:var(--tk-mute)}
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Find the design. Ask on WhatsApp.</h1>
-        <p>Browse a curated range of bridal, kundan, temple and everyday jewellery, then message us the design code. We reply with availability and today's price.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#catalogue">Browse designs</a>
-          <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to see more designs." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-        </div>
-        <p class="fine">Enquiry only. This site does not take online payments.</p>
-      </div>
-      <figure class="hero-fig">
-        <picture>
-          <source srcset="gold1-sm.jpg 480w, gold1.jpg 736w" sizes="(max-width:820px) 80vw, 420px">
-          <img src="gold1-sm.jpg" width="736" height="1097" fetchpriority="high" decoding="async" alt="22K gold filigree necklace and earrings on a cream bust (sample visual)">
-        </picture>
-      </figure>
-    </div>
-  </section>
+/* nav */
+nav.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo svg{width:28px;height:28px;color:var(--gold);flex:none}
+.logo b{display:block;font:600 1.45rem/1 var(--f-logo);letter-spacing:.2em;text-transform:uppercase}
+.logo small{display:block;font:400 .7rem/1 var(--f-body);color:var(--mute);letter-spacing:.2em;text-transform:uppercase;margin-top:.3rem}
+nav.top ul{display:flex;gap:2rem;list-style:none;margin:0;padding:0}
+nav.top ul a{text-decoration:none;color:var(--mute);font-size:.98rem;transition:color .2s}
+nav.top ul a:hover{color:var(--accent-ink)}
+.right{display:flex;gap:.8rem;align-items:center}
+.themes{display:flex;gap:.45rem}
+.themes button{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;transition:transform .2s,border-color .2s}
+.themes button:hover{transform:scale(1.1)}
+.themes button[aria-pressed=true]{border-color:var(--accent-ink);box-shadow:0 0 0 2px var(--bg)}
+.tbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card2);color:var(--fg);display:grid;place-items:center;cursor:pointer;padding:0;transition:background-color .2s,border-color .2s,color .2s}
+.tbtn svg{width:20px;height:20px}
+.tbtn:hover{border-color:var(--accent-ink);color:var(--accent-ink)}
+@media(max-width:940px){nav.top ul{display:none}}
+@media(max-width:640px){.right .btn{display:none}.logo small{display:none}.logo b{font-size:1.2rem}}
 
-  <section class="trust" aria-label="Why customers enquire with us">
-    <ul class="wrap trust-list">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>BIS Hallmark</b>Gold jewellery carries a BIS hallmark with a 6-character HUID. Ask for it to be shown on the piece.</span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/><path d="M18 7v4M6 17v-4"/></svg><span><b>Exchange policy</b>Old-gold exchange terms are explained in store before you decide. Nothing is fixed over chat.</span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>Enquiry first</b>Final price depends on the day's rate, weight, making charges and GST, confirmed in store.</span></li>
-    </ul>
-  </section>
+/* menu (three-dot popover) */
+.menu{position:fixed;z-index:90;min-width:250px;max-width:calc(100vw - 16px);background:var(--card2);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:.4rem;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);max-height:calc(100svh - 16px);overflow:auto}
+.menu button,.menu a{display:flex;gap:.75rem;align-items:center;width:100%;min-height:46px;padding:.45rem .8rem;border:0;background:none;border-radius:12px;color:inherit;text-decoration:none;font:400 .98rem var(--body);text-align:left;cursor:pointer}
+.menu button:hover,.menu a:hover,.menu button:focus-visible,.menu a:focus-visible{background:var(--bg2);outline:none}
+.menu svg{width:20px;height:20px;flex:none;color:var(--accent-ink)}
+.menu small{display:block;color:var(--mute);font-size:.8rem;line-height:1.3}
+.menu hr{border:0;border-top:1px solid var(--line);margin:.3rem .6rem}
 
-  <section id="rates" class="band" aria-labelledby="rates-h">
-    <div class="wrap">
-      <div class="head">
-        <h2 id="rates-h">Gold and silver rates</h2>
-        <div class="seg" role="group" aria-label="Rate unit">
-          <button type="button" class="seg-btn" data-unit="1" aria-pressed="true">Per 1 g</button>
-          <button type="button" class="seg-btn" data-unit="10" aria-pressed="false">Per 10 g</button>
-        </div>
-      </div>
-      <div id="rate-cards" class="rate-grid" aria-live="polite"><p class="muted">Loading rates…</p></div>
-      <p id="rate-meta" class="fine"></p>
-      <p class="fine">Rates are indicative. Final billing depends on making charges, GST, your city's rate and in-store confirmation.</p>
-    </div>
-  </section>
+/* hero */
+.hero{padding-block:.4rem clamp(1.4rem,3vw,2.4rem)}
+.herobox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:var(--bg2);border-radius:34px;overflow:hidden;min-height:clamp(520px,58vw,640px)}
+.hcopy{padding:clamp(1.8rem,4.5vw,4.2rem);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.hero h1{font:500 clamp(3.1rem,6.2vw,5.8rem)/.96 var(--f-hero);letter-spacing:-.01em}
+.hero h1 em{font-weight:400}
+.hero .sub{margin:1.4rem 0 2rem;max-width:34ch;color:var(--mute);font-size:1.15rem}
+.acts{display:flex;gap:.8rem;flex-wrap:wrap}
+.slides{position:relative;min-height:380px;background:var(--bg2)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.slide.on{opacity:1}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(12,4,6,.74))}
+.slide .cap{position:absolute;left:0;right:0;bottom:58px;z-index:2;text-align:center;color:#fff;padding-inline:4rem}
+.slide .cap b{display:block;font:italic 500 clamp(1.7rem,2.8vw,2.3rem)/1.1 var(--f-hero)}
+.slide .cap span{font-size:.92rem;color:rgba(255,255,255,.88)}
+.ar{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#1c1512;display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 8px 20px -10px rgba(0,0,0,.5);transition:background-color .2s}
+.ar:hover{background:#fff}
+.ar svg{width:18px;height:18px}
+#hPrev{left:14px}#hNext{right:14px}
+.dots{position:absolute;left:0;right:0;bottom:12px;z-index:3;display:flex;justify-content:center;gap:.1rem}
+.dots button{width:32px;height:32px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}
+.dots button::after{content:"";width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.55);transition:width .3s ease,background-color .3s ease}
+.dots button[aria-current=true]::after{width:26px;background:#fff}
+.strip{list-style:none;margin:0;padding:1.5rem 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.strip li{display:flex;gap:.9rem;align-items:center;padding-inline:1.2rem;border-left:1px solid var(--line);font-size:.88rem;color:var(--mute);min-width:0}
+.strip li:first-child{border-left:0;padding-left:0}
+.strip svg{width:30px;height:30px;color:var(--accent-ink);flex:none}
+.strip b{display:block;color:var(--fg);font-weight:500;font-size:.98rem}
+@media(max-width:860px){.herobox{grid-template-columns:minmax(0,1fr)}.slides{order:-1;height:min(112vw,470px);min-height:0}.strip{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.2rem}.strip li:nth-child(odd){border-left:0;padding-left:0}}
+@media(max-width:480px){.strip li{padding-inline:.4rem .2rem}.slide .cap{padding-inline:3.4rem}}
 
-  <section id="catalogue" class="wrap section" aria-labelledby="cat-h">
-    <div class="head">
-      <h2 id="cat-h">Catalogue</h2>
-      <p class="muted">A small selection from a larger collection. Sample visuals, subject to availability.</p>
-    </div>
-    <div class="filters" role="search">
-      <label class="field grow"><span>Search</span><input id="f-q" type="search" placeholder="Name or design code, e.g. AU-102" autocomplete="off" maxlength="60"></label>
-      <label class="field"><span>Karat / metal</span><select id="f-karat"></select></label>
-      <label class="field"><span>Collection</span><select id="f-coll"></select></label>
-      <button id="f-reset" class="btn btn-quiet" type="button">Reset</button>
-    </div>
-    <div id="chips" class="chips" role="group" aria-label="Category"></div>
-    <p id="count" class="muted count" role="status" aria-live="polite"></p>
-    <div id="grid" class="grid"></div>
-    <div id="more" class="more"></div>
-    <noscript><p class="muted">The catalogue needs JavaScript. You can still message us on <a href="https://wa.me/919818082060">WhatsApp</a>.</p></noscript>
-  </section>
+section.blk{padding-block:clamp(3.2rem,7vw,6rem)}
+.alt{background:var(--bg2)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:1rem 2rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.head h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1.1}
+.head p{color:var(--mute);max-width:44ch}
 
-  <section id="visit" class="band" aria-labelledby="visit-h">
-    <div class="wrap">
-      <h2 id="visit-h">Visit the showroom</h2>
-      <div class="visit-grid">
-        <div class="gallery">
-          <figure>
-            <picture><source srcset="show2-sm.jpg 480w, show2.jpg 735w" sizes="(max-width:820px) 92vw, 380px"><img src="show2-sm.jpg" width="735" height="894" loading="lazy" decoding="async" alt="Showroom interior with arched green display niches, glass counters and white chairs (sample visual)"></picture>
-            <figcaption>Interior, sample visual</figcaption>
-          </figure>
-          <figure>
-            <picture><source srcset="show1-sm.jpg 480w, show1.jpg 736w" sizes="(max-width:820px) 92vw, 380px"><img src="show1-sm.jpg" width="736" height="552" loading="lazy" decoding="async" alt="Showroom counter with jewellery trays and green seating (sample visual)"></picture>
-            <figcaption>Counter area, sample visual</figcaption>
-          </figure>
-          <p class="fine">Exterior photo: add your own shopfront image here.</p>
-        </div>
-        <div class="info">
-          <h3>Aurelia, Tower Chowk</h3>
-          <dl class="facts">
-            <div><dt>Address</dt><dd>Tower Chowk, Darbhanga, Bihar 846004 (sample address)</dd></div>
-            <div><dt>Hours</dt><dd>Open daily, 11:00 AM to 8:30 PM</dd></div>
-            <div><dt>Phone</dt><dd><a data-tel href="tel:+919818082060">+91 98180 82060</a> (demo number)</dd></div>
-          </dl>
-          <div class="actions">
-            <a class="btn btn-primary" data-tel href="tel:+919818082060">Call</a>
-            <a class="btn btn-wa" data-wa data-wa-text="Hello Aurelia, I would like to visit the showroom. Please share the best time." href="https://wa.me/919818082060" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <a class="btn btn-quiet" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tower+Chowk,+Darbhanga,+Bihar" target="_blank" rel="noopener noreferrer">Get directions</a>
-          </div>
-          <div class="map">
-            <iframe title="Map showing Tower Chowk, Darbhanga" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tower+Chowk,+Darbhanga,+Bihar&amp;output=embed"></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
+/* category tiles and bestsellers rail */
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.tile{position:relative;border:0;padding:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;cursor:pointer;background:var(--bg2);color:#fff;text-align:left}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.06)}
+.tile::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(transparent,rgba(16,8,6,.8))}
+.tile span{position:absolute;left:16px;right:14px;bottom:14px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:.5rem;font:500 1.3rem/1.15 var(--f-head)}
+.tile svg{width:20px;height:20px;flex:none}
+.tile[aria-pressed=true]{outline:3px solid var(--accent-ink);outline-offset:3px}
+.railhead{display:flex;gap:.6rem;align-items:center}
+.rail{display:flex;gap:1.3rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:.6rem;scroll-padding-inline:2px}
+.rail::-webkit-scrollbar{display:none}
+.rail .card{flex:0 0 min(272px,74vw);scroll-snap-align:start}
+.rail .card .pic{aspect-ratio:1/1.12}
+@media(max-width:900px){.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;padding-bottom:.6rem;scrollbar-width:none}.tile{flex:0 0 min(46%,190px);scroll-snap-align:start}}
 
-<footer class="site-footer">
+/* filters */
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;padding:1.1rem 1.2rem;margin-bottom:1rem}
+.filters label,.form label,.toolbar label{display:flex;flex-direction:column;gap:.35rem;color:var(--mute);font-size:.9rem;min-width:0}
+.toolbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;gap:1rem;align-items:end;margin-bottom:1.4rem}
+select,input[type=text],input[type=search],input[type=number],input[type=date],textarea{width:100%;min-height:46px;padding:.55rem .85rem;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:400 1rem var(--body)}
+input[type=range]{accent-color:var(--accent-ink);width:100%;min-height:44px}
+select:focus,input:focus,textarea:focus{border-color:var(--accent-ink)}
+.chip{min-height:46px;padding:.5rem 1.2rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--fg);font:500 .95rem var(--body);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.chip[aria-pressed=true]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+@media(max-width:900px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.toolbar .chip{grid-column:1/-1}}
+@media(max-width:480px){.filters,.toolbar{grid-template-columns:minmax(0,1fr)}}
+.count{color:var(--mute);margin-bottom:1.2rem;font-size:.92rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:2rem 1.5rem}
+.card{position:relative;display:flex;flex-direction:column;gap:1rem}
+.card .pic{position:relative;border:0;padding:0;display:block;width:100%;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--bg2);cursor:zoom-in}
+.card .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img{transform:scale(1.05)}
+.card .tools{position:absolute;top:12px;right:12px;display:flex;gap:.45rem;z-index:2}
+.card .tools .tbtn{background:rgba(255,255,255,.92);color:#1c1512;border:0;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+.card .tools .tbtn[aria-pressed=true]{background:var(--accent);color:var(--accent-fg)}
+.card .hm{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:.4rem;padding:.3rem .75rem;border-radius:999px;background:rgba(14,6,8,.62);color:#f6e9bf;font-size:.8rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.card .hm svg{width:14px;height:14px}
+.card .meta{display:flex;flex-direction:column;gap:.25rem;flex:1}
+.code{color:var(--accent-ink);font-weight:500;font-size:.86rem;letter-spacing:.04em}
+.card h3{font-size:1.4rem;line-height:1.18}
+.card .sp{color:var(--mute);font-size:.92rem}
+.card .pr{font:500 1.35rem var(--f-body);font-variant-numeric:lining-nums tabular-nums;margin:auto 0 .7rem;padding-top:.5rem}
+.card .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.more{display:flex;justify-content:center;margin-top:2.4rem}
+.none{padding:2rem;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:var(--r);grid-column:1/-1}
+
+/* band */
+.band{background:var(--panel);color:var(--panel-fg);border-radius:32px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:stretch}
+.band .txt{padding:clamp(1.8rem,4vw,3.6rem);display:grid;gap:1.1rem;align-content:center}
+.band h2{font:500 clamp(2.5rem,4.6vw,4rem)/1 var(--f-hero)}
+.band h2 em{color:var(--panel-gold)}
+.band p{color:var(--panel-mute);max-width:46ch}
+.band .btn{background:var(--panel-btn);border-color:var(--panel-btn);color:var(--panel-btn-fg);width:fit-content}
+.band .btn:hover{background:var(--panel-btn-hi);border-color:var(--panel-btn-hi)}
+.band .ph{min-height:320px;position:relative}
+.band .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cd{display:flex;gap:.6rem;flex-wrap:wrap}
+.cd div{min-width:74px;text-align:center;border:1px solid var(--panel-line);border-radius:16px;padding:.6rem .5rem;background:var(--panel-tint)}
+.cd b{display:block;font:500 2.3rem/1.1 var(--f-hero);color:var(--panel-gold);font-variant-numeric:tabular-nums}
+.cd small{color:var(--panel-mute)}
+@media(max-width:820px){.band{grid-template-columns:minmax(0,1fr)}.band .ph{min-height:260px;order:-1}}
+
+/* viewer dialog */
+dialog{border:1px solid var(--line);border-radius:28px;background:var(--bg);color:var(--fg);padding:0;width:min(1040px,calc(100% - 24px));max-height:calc(100svh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(10,3,5,.7);backdrop-filter:blur(4px)}
+.mdl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.mdl .viewer{padding:1.2rem;display:grid;gap:.8rem;align-content:start}
+.mdl .info{padding:1.8rem 1.8rem 2rem;display:grid;gap:.95rem;align-content:start}
+.vp{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--bg2);touch-action:none;cursor:grab;position:relative}
+.vp.drag{cursor:grabbing}
+.pz{width:100%;height:100%;transform-origin:0 0;will-change:transform}
+.pz img{width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.zc{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.zc button{min-width:44px;min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:500 1rem var(--body);cursor:pointer}
+.zc span{color:var(--mute);font-size:.88rem;margin-left:auto}
+.badges{display:flex;gap:.5rem;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .85rem;border-radius:999px;border:1px solid var(--accent-ink);color:var(--accent-ink);font-size:.86rem;font-weight:500}
+.badge svg{width:15px;height:15px}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;font-size:.94rem;margin:0}
+.spec dt{color:var(--mute)}
+.spec dd{margin:0;text-align:right}
+table.bk{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+table.bk td{padding:.55rem 0;border-bottom:1px solid var(--line)}
+table.bk td:last-child{text-align:right}
+table.bk tr.tot td{border-bottom:0;font:500 1.6rem var(--f-body);color:var(--accent-ink);padding-top:.8rem}
+.x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;z-index:3}
+@media(max-width:760px){.mdl{grid-template-columns:minmax(0,1fr)}}
+.prose{padding:1.8rem;display:grid;gap:.8rem;max-width:640px}
+.prose h2{font-size:2.2rem}
+.prose ul{margin:0;padding-left:1.1rem;color:var(--mute)}
+
+/* craft */
+.craft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.craft figure{margin:0;display:grid;gap:1rem;align-content:start}
+.craft .im{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.craft img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.craft figure:hover img{transform:scale(1.05)}
+.craft h3{font-size:1.5rem}
+.craft p{color:var(--mute)}
+@media(max-width:860px){.craft{grid-template-columns:minmax(0,1fr)}}
+
+/* studio */
+.tabs{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;margin-bottom:1.3rem;padding-bottom:2px}
+.tabs button{flex:none;min-height:44px;padding:.5rem 1.15rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 .95rem var(--body);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.panel{padding:1.8rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem}
+.panel[hidden]{display:none}
+.panel h3{font-size:1.9rem;margin-bottom:.4rem}
+.lead{color:var(--mute)}
+.form{display:grid;gap:.95rem;align-content:start}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.receipt{background:var(--card2);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem;display:grid;gap:.6rem;align-content:start}
+.receipt h4{margin:0;font:italic 500 1.35rem var(--f-head)}
+.receipt .big{font:500 clamp(2rem,4vw,2.7rem) var(--f-body);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.receipt .ln{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums;border-bottom:1px dashed var(--line);padding-bottom:.45rem}
+.receipt .ln.em span:last-child{color:var(--accent-ink);font-weight:600}
+.receipt small{color:var(--mute)}
+.rbtns{display:flex;gap:.6rem;flex-wrap:wrap}
+details.acc{border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;background:var(--card2)}
+details.acc summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500}
+details.acc p,details.acc li{color:var(--mute);font-size:.9rem}
+details.acc ul{margin:0 0 .8rem;padding-left:1.1rem}
+.slots{display:flex;flex-wrap:wrap;gap:.5rem}
+.slots label{display:inline-flex;flex-direction:row}
+.slots input{position:absolute;opacity:0;width:1px;height:1px}
+.slots span{display:inline-block;padding:.5rem .95rem;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:.9rem;color:var(--fg);background:var(--card2)}
+.slots input:checked+span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.slots input:focus-visible+span{outline:2px solid var(--accent-ink);outline-offset:2px}
+.drop{border:1px dashed var(--accent-ink);border-radius:var(--r);padding:1.2rem;text-align:center;color:var(--mute);min-height:200px;display:grid;place-items:center;align-content:center;gap:.8rem;overflow:hidden}
+.drop img{max-height:240px;border-radius:12px;object-fit:contain}
+.vault{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.vault li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .8rem;align-items:center;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px}
+.vault li span{overflow-wrap:anywhere}
+.vault .acts2{display:flex;gap:.4rem}
+textarea.json{font:400 .8rem/1.4 ui-monospace,Menlo,Consolas,monospace;min-height:110px}
+@media(max-width:820px){.panel{grid-template-columns:minmax(0,1fr);padding:1.1rem}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+
+/* showroom */
+.cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.6rem;align-items:stretch}
+.ph2{position:relative;border-radius:var(--r);overflow:hidden;height:100%;min-height:520px;background:var(--bg2)}
+.ph2 img,.ph3 img{width:100%;height:100%;object-fit:cover;display:block}
+.ph3{border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;background:var(--bg2)}
+.cap2{position:absolute;left:14px;bottom:14px;padding:.35rem .85rem;border-radius:999px;background:rgba(14,6,8,.62);color:#f6e9bf;font-size:.82rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.stack{display:grid;gap:1.3rem}
+.shop{padding:1.8rem;display:grid;gap:.8rem;align-content:start}
+.shop h3{font-size:1.9rem}
+.shop dl{margin:.4rem 0 0;display:grid;gap:.8rem}
+.shop dt{color:var(--mute);font-size:.88rem}
+.shop dd{margin:0}
+.status{display:inline-flex;align-items:center;gap:.5rem;width:fit-content;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--line);font-weight:500;font-size:.92rem}
+.status.open{border-color:var(--accent-ink);color:var(--accent-ink)}
+.mapcard{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:250px;background:var(--bg2);display:block;text-decoration:none}
+.mapcard svg{position:absolute;inset:0;width:100%;height:100%}
+.mapcard .go{position:absolute;left:16px;bottom:16px}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.5);opacity:.8}100%{transform:scale(2.2);opacity:0}}
+.pic-wrap{position:relative}
+.numline{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.numline a.n{font:500 1.3rem var(--f-body);text-decoration:none;color:var(--fg)}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.rv blockquote{margin:0;padding:1.8rem;display:grid;gap:1.2rem;align-content:space-between;background:var(--card2);border:1px solid var(--line);border-radius:var(--r)}
+.rv blockquote p{font:italic 500 1.55rem/1.3 var(--f-hero)}
+.rv cite{display:flex;gap:.8rem;align-items:center;color:var(--mute);font-size:.9rem;font-style:normal}
+.rv cite i{width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font:600 1.1rem var(--f-head);font-style:normal;flex:none}
+.rv cite b{display:block;color:var(--fg);font-weight:500}
+@media(max-width:900px){.cols,.rv{grid-template-columns:minmax(0,1fr)}.ph2{height:auto;min-height:0;aspect-ratio:4/5}}
+footer.foot{background:var(--panel);color:var(--panel-fg);margin-top:2rem;margin-bottom:84px;margin-inline:calc(-1 * var(--g));padding:clamp(2.5rem,5vw,4rem) var(--g) 2.5rem}
+footer.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:2rem}
+footer.foot .logo b{color:var(--panel-fg)}
+footer.foot .logo small{color:var(--panel-mute)}
+footer.foot h4{font:500 1.3rem var(--f-head);margin-bottom:.6rem;color:var(--panel-gold)}
+footer.foot p,footer.foot li,footer.foot .note{color:var(--panel-mute);font-size:.94rem}
+footer.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+footer.foot a{color:var(--panel-fg);text-underline-offset:3px}
+footer.foot button.lnk{background:none;border:0;color:var(--panel-gold);text-decoration:underline;cursor:pointer;font:inherit;padding:0;min-height:44px;text-align:left}
+footer.foot .fine{grid-column:1/-1;border-top:1px solid var(--panel-line);padding-top:1.2rem}
+@media(max-width:900px){footer.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer.foot .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){footer.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.band.flip{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+@media(max-width:820px){.band.flip{grid-template-columns:minmax(0,1fr)}}
+.imgfail{background:linear-gradient(135deg,var(--bg2),var(--card2));object-fit:contain!important;padding:12%}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;gap:.6rem;justify-content:center;padding:.65rem max(16px,env(safe-area-inset-right,0px)) calc(.65rem + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:color-mix(in srgb,var(--tk-bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid color-mix(in srgb,var(--tk-gold) 30%,transparent)}
+.bar .btn{min-height:46px;flex:1;max-width:280px;font-size:.92rem}
+.bar .btn.ghost{color:var(--tk-fg);border-color:color-mix(in srgb,var(--tk-gold) 60%,transparent)}
+.bar .btn.ghost:hover{color:var(--tk-gold);border-color:var(--tk-gold)}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--accent);color:var(--accent-fg);padding:.7rem 1.3rem;border-radius:999px;font-weight:500;z-index:95;opacity:0;pointer-events:none;transition:opacity .25s;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1}
+@media print{.ticker,.bar,nav,footer,header,section:not(#studio),.tabs,.form,.alt,.band{display:none!important}#p-book{display:block!important}}
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Aurelia Fine Jewellery (illustrative demo)","description":"Illustrative demo listing for a fictional concept brand. Not a real business.","address":{"@type":"PostalAddress","streetAddress":"Tower Chowk","addressLocality":"Darbhanga","addressRegion":"Bihar","addressCountry":"IN"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:30"}],"priceRange":"₹₹₹"}</script>
+
+<a class="skip" href="#catalogue">Skip to collection</a>
+<div class="ticker" role="region" aria-label="Indicative rates">
   <div class="wrap">
-    <p><b>Scope note.</b> This website is a catalogue and enquiry tool. It has no online payment, cart, login or checkout. Every purchase is confirmed and paid for in store.</p>
-    <p>Aurelia Fine Jewellery is a fictional concept brand used for a design demo. Images are AI-generated or sample visuals and do not guarantee that a piece is in stock. Weights and designs are indicative.</p>
-    <p class="fine">&copy; <span id="yr">2026</span> Aurelia concept demo</p>
+    <span>24K<b id="t24"></b></span><span>22K<b id="t22"></b></span><span>18K<b id="t18"></b></span><span>Silver<b id="tS"></b></span>
+    <span class="tag">Indicative rates per gram · <span id="tStamp"></span></span>
   </div>
-</footer>
+</div>
 
-<dialog id="modal" aria-labelledby="m-title"></dialog>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="app.js" defer></script>
-</body>
-</html>
+<div class="wrap">
+<nav class="top" aria-label="Main">
+  <a class="logo" href="#top" aria-label="Aurelia Fine Jewellery, home">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 5h16l5 7-13 15L3 12z"/><path d="M3 12h26M12 5l-3 7 7 15 7-15-3-7M16 5v0"/></svg>
+    <span><b>Aurelia</b><small>Fine Jewellery</small></span>
+  </a>
+  <ul><li><a href="#collections">Collections</a></li><li><a href="#catalogue">Catalogue</a></li><li><a href="#lookbook">Lookbook</a></li><li><a href="#studio">The Studio</a></li><li><a href="#showroom">Showroom</a></li><li><a href="#stories">Bridal Stories</a></li></ul>
+  <div class="right">
+    <div class="themes" id="themes" role="group" aria-label="Colour theme">
+      <button type="button" data-t="ivory" aria-label="Ivory theme" aria-pressed="true" style="background:linear-gradient(135deg,#faf6ef 50%,#a07c32 50%)"></button>
+      <button type="button" data-t="pearl" aria-label="Pearl white and cream theme" aria-pressed="false" style="background:linear-gradient(135deg,#ffffff 50%,#e6d9c1 50%)"></button>
+      <button type="button" data-t="maison" aria-label="Maison maroon theme" aria-pressed="false" style="background:linear-gradient(135deg,#f7f0e7 50%,#5a1a27 50%)"></button>
+      <button type="button" data-t="cocoa" aria-label="Cocoa brown theme" aria-pressed="false" style="background:linear-gradient(135deg,#fbf5ed 50%,#4a3328 50%)"></button>
+    </div>
+    <a class="btn sm" href="#studio" data-tab="book">Book Viewing</a>
+    <button class="tbtn" id="moreBtn" type="button" aria-label="More options" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="herobox">
+    <div class="hcopy">
+      <h1>Jewellery that <em>shines</em> like&nbsp;you.</h1>
+      <p class="sub">Hallmarked gold and certified diamonds, with every rupee itemised. Explore, estimate and visit by appointment.</p>
+      <div class="acts"><a class="btn" href="#collections">Explore Collections</a><a class="btn ghost" href="#studio" data-tab="book">Book Private Viewing</a></div>
+    </div>
+    <div class="slides" id="arch" role="group" aria-roledescription="carousel" aria-label="Featured collections">
+      <div class="slide on" aria-hidden="false"><img src="model2-sm.jpg" srcset="model2-sm.jpg 480w, model2.jpg 736w" sizes="(max-width:860px) 100vw, 640px" width="736" height="1104" alt="Bride wearing a kundan and pearl necklace set" style="object-position:50% 36%" fetchpriority="high"><div class="cap"><b>The Bridal Edit</b><span>Kundan and pearl sets for the wedding season</span></div></div>
+      <div class="slide" aria-hidden="true"><img src="model1-sm.jpg" srcset="model1-sm.jpg 480w, model1.jpg 736w" sizes="(max-width:860px) 100vw, 640px" width="736" height="1040" alt="Woman wearing a ruby and diamond necklace" style="object-position:50% 45%" loading="lazy" decoding="async"><div class="cap"><b>Rubies and Diamonds</b><span>Certified stones, set one at a time</span></div></div>
+      <div class="slide" aria-hidden="true"><img src="gold2-sm.jpg" srcset="gold2-sm.jpg 480w, gold2.jpg 736w" sizes="(max-width:860px) 100vw, 640px" width="736" height="805" alt="22 carat gold floral necklace on a bust with red roses" style="object-position:50% 40%" loading="lazy" decoding="async"><div class="cap"><b>Heritage 22K Gold</b><span>Hand-finished and hallmarked with HUID</span></div></div>
+      <button class="ar" id="hPrev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ar" id="hNext" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dots" role="group" aria-label="Choose slide"><button type="button" aria-label="Show slide 1" aria-current="true"></button><button type="button" aria-label="Show slide 2" aria-current="false"></button><button type="button" aria-label="Show slide 3" aria-current="false"></button></div>
+    </div>
+  </div>
+  <ul class="strip">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>BIS Hallmark</b>HUID on every piece</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18"/></svg><span><b>IGI and GIA</b>Certified diamonds</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span><b>Itemised pricing</b>Metal, making and GST</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5M18 3v4h-4M6 21v-4h4"/></svg><span><b>Exchange terms</b>Written before you buy</span></li>
+  </ul>
+</header>
+</div>
+
+<div class="wrap">
+<section class="blk" id="collections" style="padding-bottom:0">
+  <div class="head" data-r><h2>Explore Our <em>Collections</em></h2><button class="btn ghost sm" id="allCats" type="button">View all pieces</button></div>
+  <div class="tiles" id="cats" role="group" aria-label="Collections"></div>
+</section>
+
+<section class="blk" id="best" style="padding-bottom:0">
+  <div class="head" data-r><h2>Most Loved <em>Pieces</em></h2>
+    <div class="railhead"><button class="tbtn" id="rPrev" type="button" aria-label="Scroll bestsellers left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tbtn" id="rNext" type="button" aria-label="Scroll bestsellers right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Bestselling pieces"></div>
+</section>
+</div>
+
+<div class="alt bleed"><div class="wrap">
+<section class="blk" id="catalogue">
+  <div class="head" data-r><h2>The Full <em>Catalogue</em></h2><p>Filter by purity and occasion, and open any piece for its zoomable photo and full price breakup.</p></div>
+  <div class="filters glass">
+    <label>Occasion<select id="fO"><option value="">All</option><option>Bridal</option><option>Daily</option><option>Festive</option></select></label>
+    <label>Purity<select id="fP"><option value="">All</option><option>22K</option><option>18K</option></select></label>
+    <label>Metal<select id="fM"><option value="">All</option><option>Gold</option><option>Rose gold</option><option>Diamond</option></select></label>
+    <label>Up to <span id="fWv">100 g</span><input type="range" id="fW" min="5" max="100" value="100"></label>
+  </div>
+  <div class="toolbar">
+    <label>Search<input type="search" id="fQ" placeholder="Name, code or stone"></label>
+    <label>Sort by<select id="fS"><option value="feat">Featured</option><option value="pa">Price: low to high</option><option value="pd">Price: high to low</option><option value="wt">Weight</option></select></label>
+    <button class="chip" id="fSL" type="button" aria-pressed="false">Shortlisted (0)</button>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <div class="more" id="more" hidden><button class="btn ghost" id="moreGo" type="button">Show all pieces</button></div>
+</section>
+</div></div>
+
+<div class="wrap">
+<section class="blk" style="padding-bottom:0">
+  <div class="band" data-r>
+    <div class="txt">
+      <h2>The Wedding Season <em>Edit</em></h2>
+      <p>A limited bridal collection, unveiled by private appointment at our Darbhanga showroom.</p>
+      <div class="cd" id="cd" aria-label="Time until the unveiling"><div><b id="cdD">0</b><small>days</small></div><div><b id="cdH">0</b><small>hours</small></div><div><b id="cdM">0</b><small>mins</small></div><div><b id="cdS">0</b><small>secs</small></div></div>
+      <a class="btn" href="#studio" data-tab="book">Reserve Your Viewing</a>
+    </div>
+    <div class="ph"><img src="aurora-sm.jpg" srcset="aurora-sm.jpg 480w, aurora.jpg 736w" sizes="(max-width:820px) 100vw, 520px" width="736" height="1104" alt="Gold and diamond bridal set with ivory roses" style="object-position:50% 40%" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section class="blk">
+  <div class="head" data-r><h2>The Art of <em>Craftsmanship</em></h2><p>Every piece passes through the same three disciplines before it reaches you.</p></div>
+  <div class="craft">
+    <figure data-r><div class="im"><img src="gold1-sm.jpg" srcset="gold1-sm.jpg 480w, gold1.jpg 736w" sizes="(max-width:860px) 100vw, 400px" width="736" height="1097" alt="Fine gold filigree work on a necklace" style="object-position:50% 78%" loading="lazy" decoding="async"></div><h3>Design</h3><p>Sketched and modelled by our in-house designers, then reviewed with you for bridal commissions.</p></figure>
+    <figure data-r><div class="im"><img src="lotus-sm.jpg" srcset="lotus-sm.jpg 480w, lotus.jpg 736w" sizes="(max-width:860px) 100vw, 400px" width="736" height="945" alt="Lotus necklace with set stones and pearls" style="object-position:50% 40%" loading="lazy" decoding="async"></div><h3>Casting and setting</h3><p>Hand-finished casting, with stones set one at a time under magnification.</p></figure>
+    <figure data-r><div class="im"><img src="choker-sm.jpg" srcset="choker-sm.jpg 480w, choker.jpg 736w" sizes="(max-width:860px) 100vw, 400px" width="736" height="736" alt="Antique gold choker with engraved detail" style="object-position:50% 55%" loading="lazy" decoding="async"></div><h3>Hallmarking</h3><p>BIS hallmarking with HUID, and certificates for every diamond above the reporting threshold.</p></figure>
+  </div>
+</section>
+
+<section class="blk" id="studio" style="padding-top:0">
+  <div class="head" data-r><h2>The <em>Studio</em></h2><p>Estimate, exchange and plan. Every figure is indicative and confirmed at the showroom.</p></div>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-t="est" aria-selected="true">Gold Estimator</button>
+    <button role="tab" data-t="old" aria-selected="false">Old Gold Exchange</button>
+    <button role="tab" data-t="save" aria-selected="false">11+1 Savings Scheme</button>
+    <button role="tab" data-t="book" aria-selected="false">Private Viewing</button>
+    <button role="tab" data-t="custom" aria-selected="false">Custom Design</button>
+    <button role="tab" data-t="locker" aria-selected="false">Digital Locker</button>
+  </div>
+
+  <div class="panel glass" id="p-est">
+    <div class="form">
+      <div><h3>Live Gold Value</h3><p class="lead">Enter the weight to see an estimate at the current rate.</p></div>
+      <div class="row2"><label>Purity<select id="eP"><option value="24">24K</option><option value="22" selected>22K</option><option value="18">18K</option></select></label>
+      <label>Weight in grams<input type="number" id="eW" value="10" min="0.1" max="5000" step="0.1"></label></div>
+      <label>Making charges <span id="eMv">12%</span><input type="range" id="eM" min="3" max="25" value="12"></label>
+      <details class="acc"><summary>Showroom rate desk</summary>
+        <div class="row2" style="margin:.3rem 0 .8rem"><label>24K per gram<input type="number" id="r24" min="1" step="1"></label><label>Silver per gram<input type="number" id="rS" min="1" step="1"></label></div>
+        <div class="rbtns" style="margin-bottom:.8rem"><button class="btn ghost sm" id="rReset" type="button">Reset to default rates</button></div>
+        <p class="note" id="rStamp" style="margin-bottom:.8rem"></p></details>
+    </div>
+    <div id="eOut"></div>
+  </div>
+
+  <div class="panel glass" id="p-old" hidden>
+    <div class="form">
+      <div><h3>Old Gold Exchange</h3><p class="lead">Know the approximate credit for your gold before you visit.</p></div>
+      <div class="row2"><label>Purity<select id="oP"><option value="24">24K</option><option value="22" selected>22K</option><option value="18">18K</option><option value="14">14K</option></select></label>
+      <label>Weight in grams<input type="number" id="oW" value="10" min="0.1" max="5000" step="0.1"></label></div>
+      <label>Melting and handling deduction <span id="oDv">3%</span><input type="range" id="oD" min="0" max="10" value="3"></label>
+      <label>Apply credit toward<select id="oT"></select></label>
+    </div>
+    <div id="oOut"></div>
+  </div>
+
+  <div class="panel glass" id="p-save" hidden>
+    <div class="form">
+      <div><h3>11+1 Gold Savings Scheme</h3><p class="lead">Save for eleven months. In this illustration, the twelfth instalment is contributed by Aurelia.</p></div>
+      <label>Monthly instalment <span id="sAv">₹5,000</span><input type="range" id="sA" min="1000" max="50000" step="500" value="5000"></label>
+      <label>Reminder day of month<input type="number" id="sD" min="1" max="28" value="5"></label>
+      <label>Full name<input type="text" id="sN" placeholder="Your name" autocomplete="name"></label>
+      <details class="acc"><summary>Terms and Disclosures</summary>
+        <ul><li>This is an illustrative scheme for a fictional brand. No money is collected on this page.</li><li>The twelfth instalment is shown as an example of a brand contribution; real schemes state it in writing.</li><li>Credit is redeemable against jewellery only, never as cash.</li><li>Gold rates, making charges and GST apply at the time of purchase.</li><li>Missed instalments, early exit and maturity rules are set by the showroom at enrolment.</li></ul></details>
+    </div>
+    <div id="sOut"></div>
+  </div>
+
+  <div class="panel glass" id="p-book" hidden>
+    <form class="form" id="bForm" novalidate>
+      <div><h3>Private Viewing</h3><p class="lead">Visit our bridal lounge, or view the collection live over a video call.</p></div>
+      <div class="row2"><label>Preferred date<input type="date" id="bDate" required></label><label>Category<select id="bCat"><option>Bridal sets</option><option>Diamond jewellery</option><option>Temple jewellery</option><option>Everyday luxury</option></select></label></div>
+      <div class="err" id="bErr" role="alert"></div>
+      <div><div class="note" style="margin-bottom:.4rem">Time slot</div><div class="slots" id="bSlots"></div></div>
+      <div><div class="note" style="margin-bottom:.4rem">Format</div><div class="slots"><label><input type="radio" name="mode" value="Showroom visit" checked><span>Showroom visit</span></label><label><input type="radio" name="mode" value="Video call viewing"><span>Video call viewing</span></label></div></div>
+      <label>Full name<input type="text" id="bName" required placeholder="Your name" autocomplete="name"></label>
+      <button class="btn" type="submit">Request Viewing</button>
+    </form>
+    <div id="bOut"><div class="receipt"><h4>Your appointment</h4><p class="note">Choose a date, slot and format. Your request will be summarised here, ready to copy or send to the showroom.</p></div></div>
+  </div>
+
+  <div class="panel glass" id="p-custom" hidden>
+    <div class="form">
+      <div><h3>Custom Design</h3><p class="lead">Share a reference image and our master craftsmen will respond with a design and quote.</p></div>
+      <label>Reference image (JPG, PNG or WebP, up to 5 MB)<input type="file" id="cF" accept="image/jpeg,image/png,image/webp"></label>
+      <div class="err" id="cErr" role="alert"></div>
+      <div class="row2"><label>Piece<select id="cT"><option>Ring</option><option>Necklace</option><option>Earrings</option><option>Bangles</option><option>Pendant</option></select></label><label>Budget in ₹<input type="number" id="cB" min="0" step="1000" placeholder="80000"></label></div>
+      <label>Design notes<textarea id="cN" rows="3" maxlength="400" placeholder="Stones, weight, occasion"></textarea></label>
+      <div class="receipt" id="cSum"></div>
+      <a class="btn wa" id="cGo" target="_blank" rel="noopener noreferrer" href="#">Request a Quote on WhatsApp</a>
+    </div>
+    <div class="drop" id="cPrev"><p>Your reference image will appear here.</p></div>
+  </div>
+
+  <div class="panel glass" id="p-locker" hidden>
+    <div class="form">
+      <div><h3>Digital Locker</h3><p class="lead">Keep a record of invoices, hallmark certificates and warranty cards. Saved on this device only.</p></div>
+      <input type="hidden" id="lId">
+      <label>Document name<input type="text" id="lN" maxlength="80" placeholder="Diamond necklace invoice, 2025"></label>
+      <div class="row2"><label>Type<select id="lT"><option>Invoice</option><option>Hallmark certificate</option><option>Diamond certificate</option><option>Warranty card</option></select></label>
+      <label>Certificate or invoice number<input type="text" id="lNo" maxlength="40" placeholder="Optional"></label></div>
+      <label>HUID (6 characters, optional)<input type="text" id="lH" maxlength="6" placeholder="Example: H4K9Q2" autocomplete="off" style="text-transform:uppercase"></label>
+      <div class="err" id="lErr" role="alert"></div>
+      <div class="rbtns"><button class="btn" id="lGo" type="button">Add to Locker</button><button class="btn ghost" id="lCancel" type="button" hidden>Cancel edit</button></div>
+      <details class="acc"><summary>Backup and restore</summary>
+        <p class="note" style="margin:.3rem 0 .6rem">Copy the JSON to keep a backup, or paste a backup here and import it.</p>
+        <textarea class="json" id="lJson" spellcheck="false" aria-label="Locker backup JSON"></textarea>
+        <div class="rbtns" style="margin:.6rem 0"><button class="btn ghost sm" id="lExp" type="button">Show and copy backup</button><button class="btn ghost sm" id="lImp" type="button">Import from box</button></div>
+        <label>Or import a backup file<input type="file" id="lFile" accept="application/json,.json"></label><div style="height:.8rem"></div></details>
+    </div>
+    <div class="receipt"><h4>Your documents</h4>
+      <label style="display:flex;flex-direction:column;gap:.35rem;color:var(--mute);font-size:.88rem">Filter by type<select id="lF"><option value="">All types</option><option>Invoice</option><option>Hallmark certificate</option><option>Diamond certificate</option><option>Warranty card</option></select></label>
+      <ul class="vault" id="vault"></ul></div>
+  </div>
+</section>
+
+
+</div>
+
+<div class="alt bleed"><div class="wrap">
+<section class="blk" id="showroom">
+  <div class="head" data-r><h2>The Flagship <em>Showroom</em></h2><p>Experience the collection in person, by appointment or walk-in.</p></div>
+  <div class="cols">
+    <div class="ph2" data-r><img src="show2-sm.jpg" srcset="show2-sm.jpg 480w, show2.jpg 735w" sizes="(max-width:900px) 100vw, 520px" width="735" height="894" alt="Showroom interior with emerald display niches and a long glass counter" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="cap2">Concept visual, bridal lounge</span></div>
+    <div class="stack">
+      <div class="ph3" data-r><img src="show1-sm.jpg" srcset="show1-sm.jpg 480w, show1.jpg 736w" sizes="(max-width:900px) 100vw, 640px" width="736" height="552" alt="Showroom interior with a gold chandelier and emerald display walls" loading="lazy" decoding="async"></div>
+      <div class="shop glass" data-r>
+        <h3>Aurelia, Tower Chowk</h3>
+        <span class="status" id="status">Checking hours</span>
+        <dl>
+          <div><dt>Address</dt><dd>Tower Chowk, Darbhanga, Bihar</dd></div>
+          <div><dt>Timings</dt><dd>Open daily, 11:00 AM – 8:30 PM</dd></div>
+          <div><dt>Call or WhatsApp</dt><dd class="numline"><a class="n" href="tel:+919818082060">+91 98180 82060</a><button class="btn ghost sm" type="button" data-copy="+91 98180 82060">Copy number</button></dd></div>
+          <div><dt>Bridal lounge</dt><dd>Private viewings with a design consultant, by appointment</dd></div>
+        </dl>
+        <div class="acts" style="margin-top:.6rem"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Tower+Chowk+Darbhanga+Bihar">Get Directions</a><a class="btn wa" id="waShop" target="_blank" rel="noopener noreferrer" href="#">Chat on WhatsApp</a></div>
+      </div>
+      <a class="mapcard" data-r target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Tower+Chowk+Darbhanga+Bihar" aria-label="Open Tower Chowk, Darbhanga in maps">
+        <svg viewBox="0 0 520 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="520" height="300" fill="var(--bg2)"/>
+          <g fill="none" stroke="var(--line)" stroke-linecap="round"><path d="M-10 220C120 200 200 150 330 140S480 80 540 60" stroke-width="22"/><path d="M240 -10C250 80 270 190 300 310" stroke-width="18"/><path d="M-10 80C100 100 180 70 280 90" stroke-width="10"/><path d="M360 310C380 250 440 220 540 210" stroke-width="10"/><path d="M60 310C80 260 120 240 150 200" stroke-width="8"/></g>
+          <g fill="var(--line)" opacity=".55"><rect x="330" y="170" width="70" height="40" rx="8"/><rect x="60" y="110" width="90" height="50" rx="8"/><rect x="400" y="100" width="80" height="36" rx="8"/><rect x="330" y="34" width="60" height="50" rx="8"/></g>
+          <g transform="translate(262 138)"><circle class="pulse" r="22" fill="var(--gold)" opacity=".5"/><circle r="9" fill="var(--gold)"/><circle r="3.5" fill="var(--bg)"/></g>
+          <text x="282" y="130" font-family="Cormorant Garamond,Georgia,serif" font-size="24" font-style="italic" fill="var(--fg)">Aurelia</text>
+          <text x="282" y="152" font-family="Jost,sans-serif" font-size="12" fill="var(--mute)">Tower Chowk, Darbhanga</text>
+        </svg>
+        <span class="btn go">Open in Maps</span>
+      </a>
+    </div>
+  </div>
+</section>
+</div></div>
+
+<div class="wrap">
+<section class="blk" id="stories">
+  <div class="head" data-r><h2>Bridal <em>Stories</em></h2><p>Illustrative words from brides who might choose Aurelia for the most important day.</p></div>
+  <div class="rv">
+    <blockquote data-r><p>“I wanted something that looked like an heirloom from the first day. The consultant sat with us for two hours and never once rushed.”</p><cite><i>A</i><span><b>Ananya M.</b>Bride, Darbhanga</span></cite></blockquote>
+    <blockquote data-r><p>“Seeing gold, making and GST on separate lines made the decision easy for my parents. No surprises at the counter.”</p><cite><i>P</i><span><b>Priyanka S.</b>Bride, Madhubani</span></cite></blockquote>
+    <blockquote data-r><p>“We viewed the whole bridal range over a video call before visiting. When we arrived, everything was ready for us.”</p><cite><i>S</i><span><b>Shreya K.</b>Bride, Samastipur</span></cite></blockquote>
+  </div>
+</section>
+</div>
+
+<div class="wrap">
+<section class="blk" style="padding-top:0">
+  <div class="band flip" data-r>
+    <div class="ph"><img src="rosegold-sm.jpg" srcset="rosegold-sm.jpg 480w, rosegold.jpg 735w" sizes="(max-width:820px) 100vw, 520px" width="735" height="985" alt="Rose gold necklace set with blush diamonds" style="object-position:50% 45%" loading="lazy" decoding="async"></div>
+    <div class="txt">
+      <h2>The Aurelia <em>Promise</em></h2>
+      <p>Every piece is hallmarked, every diamond certified and every price itemised. Exchange and buyback terms are written down before you decide, so there are no surprises at the counter.</p>
+      <button class="btn" id="termsBtn" type="button">Read Exchange and Pricing Terms</button>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer class="foot"><div class="wrap">
+  <div><a class="logo" href="#top" aria-label="Back to top"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 5h16l5 7-13 15L3 12z"/><path d="M3 12h26M12 5l-3 7 7 15 7-15-3-7"/></svg><span><b>Aurelia</b><small>Fine Jewellery</small></span></a>
+    <p style="margin-top:1rem;max-width:34ch">Hallmarked gold and certified diamond jewellery, itemised to the rupee.</p>
+    <p style="margin-top:.8rem"><a href="tel:+919818082060">+91 98180 82060</a><br>Tower Chowk, Darbhanga, Bihar<br>Open daily, 11:00 AM – 8:30 PM</p></div>
+  <div><h4>Shop</h4><ul><li><a href="#catalogue" data-cat="Bridal">Bridal</a></li><li><a href="#catalogue" data-cat="Gold">Gold</a></li><li><a href="#catalogue" data-cat="Diamond">Diamond</a></li><li><a href="#catalogue" data-cat="Kundan &amp; Temple">Kundan and Temple</a></li><li><a href="#catalogue" data-cat="Everyday">Everyday</a></li></ul></div>
+  <div><h4>The Maison</h4><ul><li><a href="#showroom">Showroom</a></li><li><a href="#stories">Bridal stories</a></li><li><a href="#studio" data-tab="book">Private viewing</a></li><li><a href="#studio" data-tab="custom">Custom design</a></li></ul></div>
+  <div><h4>Customer care</h4><ul><li><a href="#studio" data-tab="est">Gold estimator</a></li><li><a href="#studio" data-tab="old">Old gold exchange</a></li><li><a href="#studio" data-tab="save">11+1 scheme</a></li><li><button class="lnk" id="termsBtn2" type="button">Exchange and pricing terms</button></li><li><button class="lnk" id="privBtn" type="button">Privacy and demo disclaimer</button></li></ul></div>
+  <p class="note fine">Concept / Fictional AI Demo. Aurelia is an imaginary brand; rates, prices, identifiers, policies and testimonials are illustrative. Photography is illustrative concept imagery. Demo enquiries reach the website's developer.</p>
+</div></footer>
+
+<div class="bar"><a class="btn wa" id="waMain" href="#" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn ghost" href="#studio" data-tab="book">Book Viewing</a></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="menu" id="menu" role="menu" hidden></div>
+
+<dialog id="dlg" aria-labelledby="mTitle"><button class="btn ghost sm x" data-close aria-label="Close">Close</button><div class="mdl" id="mdl"></div></dialog>
+<dialog id="terms" aria-labelledby="tTitle"><button class="btn ghost sm x" data-close aria-label="Close">Close</button><div class="prose"><h2 id="tTitle">Exchange, Buyback and Pricing Terms</h2>
+  <p>These terms are an illustrative example for a fictional brand. A real showroom states its own policy in writing on the invoice.</p>
+  <ul><li><b>Rate source.</b> The ticker shows indicative per-gram rates set by the showroom desk, with the time of the last update. The rate on your invoice is the rate at the time of billing.</li>
+  <li><b>Price formula.</b> Metal value (net weight × rate) + making charges (a percentage of metal value) + stone value + 3% GST.</li>
+  <li><b>Hallmark.</b> Gold jewellery carries a BIS hallmark with a HUID. Diamonds above the reporting threshold come with an IGI or GIA report.</li>
+  <li><b>Exchange.</b> Old gold is tested, then valued at the day's rate for its tested purity less melting and handling loss. Stones, lac and solder are deducted from gross weight.</li>
+  <li><b>Re-assay.</b> A fire assay or XRF re-test is the binding figure. Estimates on this page are never a commitment.</li>
+  <li><b>Buyback.</b> Hallmarked pieces bought here may be sold back at the day's metal rate less a stated deduction. Making charges and stone value are not refunded on buyback.</li>
+  <li><b>11+1 scheme.</b> Redeemable against jewellery only, never as cash, as described in its own terms.</li></ul></div></dialog>
+<dialog id="priv" aria-labelledby="pTitle"><button class="btn ghost sm x" data-close aria-label="Close">Close</button><div class="prose"><h2 id="pTitle">Privacy and Demo Disclaimer</h2>
+  <p>Aurelia Fine Jewellery is a fictional concept used to demonstrate a jewellery showroom experience. It is not a real business.</p>
+  <ul><li>Rates, prices, HUID and certificate identifiers, testimonials and the showroom listing are illustrative. Photographs are illustrative concept imagery.</li><li>Nothing you type is sent to a server. Your theme, shortlist, rate overrides and locker entries are saved in this browser only.</li><li>WhatsApp buttons open a chat with a prefilled message to the demo number shown on this page. Nothing is sent until you press send there.</li><li>Reference images stay on your device and are not uploaded.</li><li>Clear your browser data to remove everything this page saved.</li></ul></div></dialog>
+
+<script>
+"use strict";
+/* ============ config ============ */
+const SHOWROOM_WA="919818082060";   // digits with country code
+const PHONE="+91 98180 82060";
+const DEFAULT_RATES={24:7500,S:95};
+const GST=0.03, STORAGE_KEY="aurelia:v2";
+const HOURS={open:11*60,close:20*60+30};
+const LAUNCH=new Date("2027-01-15T11:00:00+05:30").getTime();
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=(v,min,max,d)=>{const n=parseFloat(v);return Number.isFinite(n)?Math.min(max,Math.max(min,n)):d};
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2600)};
+async function copy(text,ok="Copied"){try{await navigator.clipboard.writeText(text);toast(ok);return true}catch(e){return false}}
+const waLink=m=>"https://wa.me/"+(SHOWROOM_WA.replace(/\D/g,""))+"?text="+encodeURIComponent(String(m).slice(0,900));
+const ist=()=>{const p=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).reduce((a,x)=>(a[x.type]=x.value,a),{});return{date:`${p.year}-${p.month}-${p.day}`,mins:(+p.hour%24)*60+ +p.minute}};
+const fmtDate=d=>new Date(d+"T00:00:00+05:30").toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
+const stamp=()=>new Date().toLocaleString("en-IN",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"})+" IST";
+const ICON={
+  chat:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>`,
+  eye:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>`,
+  heart:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>`,
+  copy:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>`,
+  cal:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>`,
+  go:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`,
+  phone:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>`,
+  info:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>`
+};
+const DIM={aurora:[736,1104],choker:[736,736],crystal:[736,1104],emerald:[736,1220],gold1:[736,1097],gold2:[736,805],gold3:[736,1307],lotus:[736,945],minimal:[736,1104],model1:[736,1040],model2:[736,1104],pinkkundan:[736,1104],rosegold:[735,985],sapphire:[736,1104],show1:[736,552],show2:[735,894],teal:[736,1307],temple:[736,985]};
+const THEMES=["ivory","pearl","maison","cocoa"];
+const pic=(n,alt,pos,sizes)=>{const d=DIM[n]||[736,1104];return `<img src="${n}-sm.jpg" srcset="${n}-sm.jpg 480w, ${n}.jpg ${d[0]}w" sizes="${sizes}" width="${d[0]}" height="${d[1]}" alt="${esc(alt)}" style="object-position:${pos}" loading="lazy" decoding="async">`};
+const FALLBACK="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3ead9"/><stop offset="1" stop-color="#e2d3b8"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/><g fill="none" stroke="#a07c32" stroke-width="3" stroke-linejoin="round"><path d="M130 190h140l40 60-110 120-110-120z"/><path d="M90 250h220M160 190l-30 60 70 120 70-120-30-60"/></g><text x="200" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#7a5c22">Aurelia</text></svg>');
+function imgFallback(i){if(!i||i.dataset.fb)return;i.dataset.fb="1";i.removeAttribute("srcset");i.classList.add("imgfail");i.src=FALLBACK}
+document.addEventListener("error",e=>{if(e.target&&e.target.tagName==="IMG")imgFallback(e.target)},true);
+const OLD_NOTES=`<details class="acc"><summary>Purity, melting and re-assay notes</summary><ul><li>Hallmarked pieces are valued on their hallmark purity. Unmarked pieces are valued on the XRF test result.</li><li>Stones, lac, enamel and solder are deducted from gross weight before net weight is taken.</li><li>Melting loss depends on the piece. Heavily worked jewellery can lose more than the slider shows.</li><li>A fire assay or re-assay is the binding figure. This page shows an estimate only.</li><li>The rate used is the indicative board rate in the ticker. Exchange and buyback rules are in the terms.</li></ul></details>`;
+const dots3=`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="12" cy="19" r="1.9"/></svg>`;
+
+/* ============ store: versioned persistence with validation ============ */
+const Store=(()=>{
+  const blank=()=>({v:2,theme:"ivory",rates:null,ratesAt:null,shortlist:[],locker:[]});
+  let s=blank();
+  const okDoc=d=>d&&typeof d.id==="string"&&typeof d.name==="string"&&d.name.length>0&&typeof d.type==="string"&&typeof d.number==="string";
+  function validate(o){const b=blank();if(!o||typeof o!=="object")return b;
+    if(THEMES.includes(o.theme))b.theme=o.theme;
+    if(o.rates&&Number.isFinite(+o.rates[24])&&Number.isFinite(+o.rates.S)&&+o.rates[24]>0&&+o.rates.S>0){b.rates={24:+o.rates[24],S:+o.rates.S};b.ratesAt=typeof o.ratesAt==="string"?o.ratesAt:null}
+    if(Array.isArray(o.shortlist))b.shortlist=o.shortlist.filter(x=>typeof x==="string").slice(0,100);
+    if(Array.isArray(o.locker))b.locker=o.locker.filter(okDoc).map(d=>({id:d.id,name:d.name.slice(0,80),type:d.type.slice(0,40),number:d.number.slice(0,40),huid:typeof d.huid==="string"?d.huid.toUpperCase().slice(0,6):"",added:typeof d.added==="string"?d.added:""})).slice(0,500);
+    return b}
+  function load(){try{const raw=localStorage.getItem(STORAGE_KEY);if(raw)s=validate(JSON.parse(raw));else{
+    /* migrate v1 keys */
+    const t=localStorage.getItem("au_theme");if(t)s.theme=validate({theme:t}).theme;
+    const old=JSON.parse(localStorage.getItem("au_vault")||"[]");if(Array.isArray(old))s.locker=old.filter(d=>d&&d.n).map((d,i)=>({id:"m"+i,name:String(d.n).slice(0,80),type:String(d.t||"Invoice"),number:"",added:""}));}}catch(e){s=blank()}}
+  const save=()=>{try{localStorage.setItem(STORAGE_KEY,JSON.stringify(s))}catch(e){}};
+  return{get:()=>s,load,save,validate,set(o){s=validate(o);save()}}
+})();
+
+/* ============ rates ============ */
+const Rates=(()=>{
+  const r={24:7500,22:6875,18:5625,14:4375,S:95};
+  function apply(k24,sv){r[24]=k24;r.S=sv;r[22]=k24*22/24;r[18]=k24*18/24;r[14]=k24*14/24;
+    $("#t24").textContent=inr(r[24]);$("#t22").textContent=inr(r[22]);$("#t18").textContent=inr(r[18]);$("#tS").textContent=inr(r.S);}
+  function init(){const st=Store.get();apply(st.rates?st.rates[24]:DEFAULT_RATES[24],st.rates?st.rates.S:DEFAULT_RATES.S);label()}
+  function label(){const st=Store.get();$("#r24").value=Math.round(r[24]);$("#rS").value=Math.round(r.S);
+    $("#rStamp").textContent=st.rates?`Last updated: ${st.ratesAt||"this session"} · desk override`:`Last updated: ${stamp()} · default rates`}
+  function override(){const a=num($("#r24").value,1,1e6,DEFAULT_RATES[24]),b=num($("#rS").value,1,1e5,DEFAULT_RATES.S);
+    const st=Store.get();st.rates={24:a,S:b};st.ratesAt=stamp();Store.save();apply(a,b);label();Studio.refresh();Catalogue.render()}
+  function reset(){const st=Store.get();st.rates=null;st.ratesAt=null;Store.save();apply(DEFAULT_RATES[24],DEFAULT_RATES.S);label();Studio.refresh();Catalogue.render();toast("Default rates restored")}
+  return{r,init,override,reset}
+})();
+
+/* ============ three-dot popover menu ============ */
+const Menu=(()=>{
+  let trig=null,items=[],y0=0,w0=0;
+  const el=()=>$("#menu");
+  function close(ret){const m=el();if(m.hidden)return;m.hidden=true;if(trig){trig.setAttribute("aria-expanded","false");if(ret)trig.focus()}trig=null}
+  function show(t,list){if(trig===t&&!el().hidden){close(true);return}close(false);const m=el();items=list;
+    m.innerHTML=list.map((it,i)=>it.sep?`<hr>`:it.href?`<a role="menuitem" href="${esc(it.href)}" ${/^https?:/.test(it.href)?'target="_blank" rel="noopener noreferrer"':""} data-i="${i}">${it.icon||""}<span>${esc(it.label)}${it.hint?`<small>${esc(it.hint)}</small>`:""}</span></a>`:`<button role="menuitem" type="button" data-i="${i}">${it.icon||""}<span>${esc(it.label)}${it.hint?`<small>${esc(it.hint)}</small>`:""}</span></button>`).join("");
+    m.hidden=false;t.setAttribute("aria-expanded","true");trig=t;y0=scrollY;w0=innerWidth;
+    const r=t.getBoundingClientRect(),w=m.offsetWidth,h=m.offsetHeight;
+    let left=Math.min(Math.max(8,r.right-w),innerWidth-w-8),top=r.bottom+8;if(top+h>innerHeight-8)top=Math.max(8,r.top-h-8);
+    m.style.left=left+"px";m.style.top=top+"px";const f=m.querySelector("[role=menuitem]");if(f)f.focus({preventScroll:true})}
+  function init(){const m=el();
+    m.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const it=items[+b.dataset.i];if(!it)return;
+      if(it.fn){e.preventDefault();close(false);it.fn()}else close(false)});
+    document.addEventListener("click",e=>{if(m.hidden)return;if(e.target.closest("#menu")||(trig&&trig.contains(e.target)))return;close(false)});
+    document.addEventListener("keydown",e=>{if(m.hidden)return;
+      if(e.key==="Escape"){e.preventDefault();close(true)}
+      else if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const L=[...m.querySelectorAll("[role=menuitem]")],i=L.indexOf(document.activeElement);L[(i+(e.key==="ArrowDown"?1:-1)+L.length)%L.length].focus()}
+      else if(e.key==="Tab")close(false)});
+    addEventListener("resize",()=>{if(innerWidth!==w0)close(false)});addEventListener("scroll",()=>{if(!m.hidden&&Math.abs(scrollY-y0)>80)close(false)},{passive:true})}
+  return{show,close,init}
+})();
+
+/* ============ catalogue ============ */
+const Catalogue=(()=>{
+  const RAW=[
+   {code:"AU-101",name:"Laurel Diamond Suite",cat:"Diamond",type:"Necklace set",inc:"Necklace, earrings and bracelet",img:"crystal",pos:"50% 42%",metal:"Diamond",purity:"18K",occasion:"Bridal",netWt:38,making:16,huid:"H4K9Q2",stone:{desc:"1.8 ct marquise and pear diamonds, VS1, F-G colour",value:240000,cert:"IGI"},feat:1},
+   {code:"AU-102",name:"Heritage Filigree Rani Set",cat:"Gold",type:"Necklace set",inc:"Necklace and earrings",img:"gold1",pos:"50% 42%",metal:"Gold",purity:"22K",occasion:"Bridal",netWt:58,making:14,huid:"H7M2X5",stone:{desc:"Hand-finished filigree, no stones",value:0},feat:2},
+   {code:"AU-103",name:"Emerald Halo Suite",cat:"Diamond",type:"Necklace set",inc:"Necklace, earrings and ring",img:"emerald",pos:"50% 38%",metal:"Diamond",purity:"18K",occasion:"Bridal",netWt:44,making:17,huid:"H2R8T1",stone:{desc:"2.1 ct emerald centre with 3.4 ct round diamonds, VS2, G colour",value:520000,cert:"GIA"},feat:3},
+   {code:"AU-104",name:"Kamal Lotus Necklace",cat:"Kundan & Temple",type:"Necklace set",inc:"Necklace and earrings",img:"lotus",pos:"50% 45%",metal:"Gold",purity:"22K",occasion:"Festive",netWt:32,making:12,huid:"H9B3L6",stone:{desc:"Ruby-red stones and seed pearls",value:14000},feat:4},
+   {code:"AU-105",name:"Maharani Antique Choker",cat:"Gold",type:"Choker",inc:"Choker with pendant drop",img:"choker",pos:"50% 50%",metal:"Gold",purity:"22K",occasion:"Bridal",netWt:96,making:15,huid:"H5D7C4",stone:{desc:"Polki, emerald and ruby accents",value:38000},feat:5},
+   {code:"AU-106",name:"Sapphire Teardrop Suite",cat:"Diamond",type:"Necklace set",inc:"Necklace and earrings",img:"sapphire",pos:"50% 40%",metal:"Diamond",purity:"18K",occasion:"Festive",netWt:36,making:16,huid:"H1N6W8",stone:{desc:"3.2 ct sapphire centre with 2.6 ct round diamonds, VS1, F colour",value:380000,cert:"GIA"},feat:6},
+   {code:"AU-107",name:"Gaja Lakshmi Temple Set",cat:"Kundan & Temple",type:"Necklace set",inc:"Necklace and earrings",img:"temple",pos:"50% 50%",metal:"Gold",purity:"22K",occasion:"Festive",netWt:64,making:13,huid:"H8F4Z3",stone:{desc:"Ruby, emerald and rice pearls",value:26000},feat:7},
+   {code:"AU-108",name:"Phool Gold Necklace",cat:"Gold",type:"Necklace",inc:"Necklace",img:"gold2",pos:"50% 50%",metal:"Gold",purity:"22K",occasion:"Festive",netWt:28,making:11,huid:"H3J9V7",stone:{desc:"Floral gold, no stones",value:0},feat:8},
+   {code:"AU-109",name:"Patti Leaf Necklace Set",cat:"Gold",type:"Necklace set",inc:"Necklace and earrings",img:"gold3",pos:"50% 40%",metal:"Gold",purity:"22K",occasion:"Daily",netWt:22,making:11,huid:"H6P1Y2",stone:{desc:"Leaf and flower motifs, no stones",value:0},feat:9},
+   {code:"AU-110",name:"Rose Blush Diamond Necklace",cat:"Diamond",type:"Necklace",inc:"Necklace",img:"rosegold",pos:"50% 55%",metal:"Rose gold",purity:"18K",occasion:"Bridal",netWt:26,making:16,huid:"H4S5G9",stone:{desc:"3.8 ct blush and white diamonds, VS2, G colour",value:410000,cert:"IGI"},feat:10},
+   {code:"AU-111",name:"Peacock Teal Bridal Set",cat:"Bridal",type:"Bridal set",inc:"Necklace, tikka, earrings, bangles and ring",img:"teal",pos:"50% 30%",metal:"Gold",purity:"22K",occasion:"Bridal",netWt:72,making:15,huid:"H2W8K5",stone:{desc:"Teal meenakari, kundan and cultured pearls",value:22000},feat:11},
+   {code:"AU-112",name:"Blush Kundan Bridal Set",cat:"Bridal",type:"Bridal set",inc:"Necklace, tikka, jhumkas and bangles",img:"pinkkundan",pos:"50% 40%",metal:"Gold",purity:"22K",occasion:"Bridal",netWt:68,making:15,huid:"H7V3E1",stone:{desc:"Polki kundan, pink quartz drops and pearls",value:30000},feat:12},
+   {code:"AU-113",name:"Petal Everyday Pendant Set",cat:"Everyday",type:"Pendant set",inc:"Pendant chain and earrings",img:"minimal",pos:"50% 38%",metal:"Gold",purity:"18K",occasion:"Daily",netWt:8.5,making:17,huid:"H5Q2M8",stone:{desc:"0.35 ct round diamonds, VS1, G colour",value:52000,cert:"IGI"},feat:13},
+   {code:"AU-114",name:"Bridal Wreath Suite",cat:"Bridal",type:"Bridal set",inc:"Necklace, earrings, bracelet and ring",img:"aurora",pos:"50% 45%",metal:"Diamond",purity:"18K",occasion:"Bridal",netWt:62,making:16,huid:"H9T6D4",stone:{desc:"2.6 ct marquise and pear diamonds, VS1, F colour",value:360000,cert:"GIA"},feat:14}
+  ];
+  /* schema validation: invalid rows are skipped with a console warning */
+  const valid=o=>{const e=[];["code","name","cat","type","inc","img","metal","purity","occasion"].forEach(k=>{if(typeof o[k]!=="string"||!o[k])e.push(k)});
+    ["netWt","making","feat"].forEach(k=>{if(!Number.isFinite(o[k])||o[k]<0)e.push(k)});if(!o.stone||!Number.isFinite(o.stone.value)||typeof o.stone.desc!=="string")e.push("stone");
+    if(e.length)console.warn("Catalogue item skipped",o.code,e);return!e.length};
+  const ITEMS=RAW.filter(valid);
+  const rateOf=it=>Rates.r[it.purity==="22K"?22:18];
+  function price(it){const rate=rateOf(it),metal=it.netWt*rate,make=metal*it.making/100,stone=it.stone.value,sub=metal+make+stone,gst=sub*GST;return{rate,metal,make,stone,gst,tot:sub+gst}}
+  const LIM=8;
+  const S={cat:"",q:"",sort:"feat",short:false,all:false};
+  const CATS=[["Bridal","pinkkundan","50% 35%"],["Gold","gold1","50% 40%"],["Diamond","sapphire","50% 45%"],["Kundan & Temple","temple","50% 50%"],["Everyday","minimal","50% 40%"]];
+  const BEST=["AU-103","AU-111","AU-102","AU-104","AU-112","AU-108","AU-113"];
+  const link=c=>location.href.split("#")[0]+"#"+c.toLowerCase();
+  const waMsg=it=>`Hello Aurelia, I would like to enquire about this piece.\nDesign code: ${it.code} (${it.name})\nApprox. weight: ${it.netWt} g, ${it.purity} ${it.metal}\nPrice today: ${inr(price(it).tot)}\nPlease share availability.`;
+  function toggle(c){const sl=Store.get().shortlist,i=sl.indexOf(c);i<0?sl.push(c):sl.splice(i,1);Store.save();render();toast(i<0?"Added to shortlist":"Removed from shortlist")}
+  function list(){const o=$("#fO").value,p=$("#fP").value,m=$("#fM").value,w=num($("#fW").value,5,100,100),q=S.q.trim().toLowerCase(),sl=Store.get().shortlist;
+    const L=ITEMS.filter(x=>(!S.cat||x.cat===S.cat)&&(!o||x.occasion===o)&&(!p||x.purity===p)&&(!m||x.metal===m)&&x.netWt<=w&&(!S.short||sl.includes(x.code))&&(!q||(x.name+" "+x.code+" "+x.stone.desc+" "+x.type+" "+x.inc).toLowerCase().includes(q)));
+    const k={feat:(a,b)=>a.feat-b.feat,pa:(a,b)=>price(a).tot-price(b).tot,pd:(a,b)=>price(b).tot-price(a).tot,wt:(a,b)=>a.netWt-b.netWt}[S.sort];return L.sort(k)}
+  const shield=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>`;
+  function card(x,sl){const on=sl.includes(x.code);
+    return `<article class="card"><div class="pic-wrap" style="position:relative"><button class="pic" data-c="${x.code}" aria-label="Quick view ${esc(x.name)}">${pic(x.img,x.name+", "+x.purity+" "+x.metal,x.pos,"(max-width:560px) 92vw,(max-width:1000px) 45vw,300px")}</button>
+      <div class="tools"><button class="tbtn" data-h="${x.code}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} shortlist: ${esc(x.name)}">${ICON.heart.replace('fill="none"',on?'fill="currentColor"':'fill="none"')}</button><button class="tbtn" data-m="${x.code}" aria-haspopup="menu" aria-expanded="false" aria-label="More actions for ${esc(x.name)}">${dots3}</button></div>
+      <span class="hm">${x.huid?shield+"BIS HUID":"Hallmarked"}</span></div>
+      <div class="meta"><span class="code">${x.code}</span><h3>${esc(x.name)}</h3><span class="sp">${x.purity} ${x.metal} · approx. ${x.netWt} g</span><span class="sp">${esc(x.inc)}</span><div class="pr">${inr(price(x).tot)}</div>
+      <div class="row"><button class="btn ghost sm" data-c="${x.code}" type="button">View details</button><a class="btn wa sm" target="_blank" rel="noopener noreferrer" href="${waLink(waMsg(x))}">${ICON.chat}Inquire</a></div></div></article>`}
+  function mini(x,sl){const on=sl.includes(x.code);
+    return `<article class="card"><div class="pic-wrap"><button class="pic" data-c="${x.code}" aria-label="Quick view ${esc(x.name)}">${pic(x.img,x.name+", "+x.purity+" "+x.metal,x.pos,"272px")}</button>
+      <div class="tools"><button class="tbtn" data-h="${x.code}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} shortlist: ${esc(x.name)}">${ICON.heart.replace('fill="none"',on?'fill="currentColor"':'fill="none"')}</button><button class="tbtn" data-m="${x.code}" aria-haspopup="menu" aria-expanded="false" aria-label="More actions for ${esc(x.name)}">${dots3}</button></div></div>
+      <div class="meta"><span class="code">${x.code}</span><h3>${esc(x.name)}</h3><span class="sp">${x.purity} ${x.metal} · approx. ${x.netWt} g</span><div class="pr">${inr(price(x).tot)}</div></div></article>`}
+  function rail(){const sl=Store.get().shortlist;$("#rail").innerHTML=BEST.map(get).filter(Boolean).map(x=>mini(x,sl)).join("")}
+  function render(){const sl=Store.get().shortlist,L=list(),show=S.all?L:L.slice(0,LIM);$("#fWv").textContent=num($("#fW").value,5,100,100)+" g";
+    $("#fSL").textContent=`Shortlisted (${sl.length})`;$("#fSL").setAttribute("aria-pressed",S.short);
+    $("#count").textContent=`${L.length} ${L.length===1?"piece":"pieces"} · prices use indicative showroom rates`;
+    $("#grid").innerHTML=L.length?show.map(x=>card(x,sl)).join(""):`<div class="none">No pieces match your selection. Adjust the filters to explore more.</div>`;
+    const more=L.length>show.length;$("#more").hidden=!more;if(more)$("#moreGo").textContent=`Show all ${L.length} pieces`;
+    rail();Studio.fillTargets()}
+  function cats(){$("#cats").innerHTML=CATS.map(([v,im,pos])=>{const d=DIM[im];return `<button class="tile" type="button" data-v="${esc(v)}" aria-pressed="${S.cat===v}"><img src="${im}-sm.jpg" width="${d[0]}" height="${d[1]}" alt="" loading="lazy" decoding="async" style="object-position:${pos}"><span>${esc(v)}${ICON.go}</span></button>`}).join("")}
+  function setCat(v,scroll){S.cat=v;S.all=false;$$(".tile").forEach(t=>t.setAttribute("aria-pressed",String(t.dataset.v===v&&v!=="")));render();if(scroll){const e=$("#catalogue");if(e)e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}}
+  function menuFor(btn){const c=btn.dataset.m,x=get(c),on=Store.get().shortlist.includes(c);
+    Menu.show(btn,[
+      {label:"Quick view",icon:ICON.eye,fn:()=>Viewer.open(c)},
+      {label:on?"Remove from shortlist":"Add to shortlist",icon:ICON.heart,fn:()=>toggle(c)},
+      {label:"Inquire on WhatsApp",icon:ICON.chat,href:waLink(waMsg(x))},
+      {label:"Book a viewing",hint:"Private appointment",icon:ICON.cal,fn:()=>Studio.goTab("book")},
+      {sep:1},
+      {label:"Copy design code",hint:c,icon:ICON.copy,fn:()=>copy(c,"Design code copied")},
+      {label:"Copy link to this piece",icon:ICON.copy,fn:async()=>{if(!(await copy(link(c),"Link copied")))toast("Copy not available. Code: "+c)}}])}
+  function init(){cats();
+    $("#cats").addEventListener("click",e=>{const b=e.target.closest(".tile");if(!b)return;setCat(S.cat===b.dataset.v?"":b.dataset.v,true)});
+    $("#allCats").addEventListener("click",()=>setCat("",true));
+    $("#rPrev").addEventListener("click",()=>$("#rail").scrollBy({left:-300,behavior:"smooth"}));$("#rNext").addEventListener("click",()=>$("#rail").scrollBy({left:300,behavior:"smooth"}));
+    ["fO","fP","fM","fW"].forEach(i=>$("#"+i).addEventListener("input",()=>{S.all=false;render()}));
+    $("#fQ").addEventListener("input",e=>{S.q=e.target.value;S.all=false;render()});$("#fS").addEventListener("input",e=>{S.sort=e.target.value;render()});
+    $("#fSL").addEventListener("click",()=>{S.short=!S.short;S.all=false;render()});
+    $("#moreGo").addEventListener("click",()=>{S.all=true;render()});
+    const act=e=>{
+      const m=e.target.closest("[data-m]");if(m){menuFor(m);return}
+      const h=e.target.closest("[data-h]");if(h){toggle(h.dataset.h);return}
+      const p=e.target.closest("[data-c]");if(p)Viewer.open(p.dataset.c)};
+    $("#grid").addEventListener("click",act);$("#rail").addEventListener("click",act);
+    render()}
+  const get=c=>ITEMS.find(i=>i.code===c);
+  return{ITEMS,price,render,init,waMsg,rateOf,get,link,setCat}
+})();
+
+/* ============ viewer dialog with pan and zoom ============ */
+const Viewer=(()=>{
+  const dlg=()=>$("#dlg");let sc=1,tx=0,ty=0,drag=null;const MAX=4;
+  const apply=()=>{const pz=$("#pz");if(!pz)return;const r=$("#vp").getBoundingClientRect();tx=Math.min(0,Math.max(-r.width*(sc-1),tx));ty=Math.min(0,Math.max(-r.height*(sc-1),ty));pz.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;$("#zl").textContent=Math.round(sc*100)+"%"};
+  function zoom(f,cx,cy){const r=$("#vp").getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const ns=Math.min(MAX,Math.max(1,sc*f));tx=cx-(cx-tx)*(ns/sc);ty=cy-(cy-ty)*(ns/sc);sc=ns;if(sc===1){tx=0;ty=0}apply()}
+  function open(code){const x=Catalogue.get(code);if(!x)return;const q=Catalogue.price(x);sc=1;tx=ty=0;
+    const cert=x.stone.cert?`<span class="badge">${x.stone.cert} certified diamond</span>`:"",rs=(Store.get().rates&&Store.get().ratesAt)||stamp();
+    $("#mdl").innerHTML=`<div class="viewer"><div class="vp" id="vp"><div class="pz" id="pz"><img src="${x.img}.jpg" width="${DIM[x.img][0]}" height="${DIM[x.img][1]}" alt="${esc(x.name)}, ${x.purity} ${x.metal}" draggable="false" style="object-position:${x.pos}"></div></div>
+      <div class="zc"><button id="zi" type="button" aria-label="Zoom in">+</button><button id="zo" type="button" aria-label="Zoom out">−</button><button id="zr" type="button">Reset</button><span id="zl">100%</span></div><p class="note">Scroll or pinch to zoom, drag to pan, double-click to zoom in.</p></div>
+      <div class="info"><div><span class="code">${x.code}</span><h2 id="mTitle" style="font-size:2.7rem;margin-top:.2rem">${esc(x.name)}</h2></div>
+      <div class="badges">${x.huid?`<span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>BIS Hallmark · HUID ${x.huid}</span>`:""}${cert}<span class="badge">Indicative · Demo</span></div>
+      <dl class="spec"><dt>Type</dt><dd>${esc(x.type)}</dd><dt>Includes</dt><dd>${esc(x.inc)}</dd><dt>Metal</dt><dd>${x.purity} ${x.metal}</dd><dt>Net weight</dt><dd>approx. ${x.netWt} g</dd><dt>Stones</dt><dd>${esc(x.stone.desc)}</dd><dt>Occasion</dt><dd>${x.occasion}</dd></dl>
+      <table class="bk"><tr><td>Metal value (${x.netWt} g at ${inr(q.rate)}/g)</td><td>${inr(q.metal)}</td></tr><tr><td>Making charges, VA (${x.making}%)</td><td>${inr(q.make)}</td></tr><tr><td>Stone value</td><td>${inr(q.stone)}</td></tr><tr><td>GST (3%)</td><td>${inr(q.gst)}</td></tr><tr class="tot"><td>Final total</td><td>${inr(q.tot)}</td></tr></table>
+      <p class="note">Rates as of ${esc(rs)}. Identifiers and prices are illustrative. Final price is confirmed at the showroom.</p>
+      <a class="btn wa" target="_blank" rel="noopener noreferrer" href="${waLink(Catalogue.waMsg(x))}">${ICON.chat}Inquire on WhatsApp</a>
+      <button class="btn ghost" id="vCopy" type="button">Copy inquiry message</button>
+      <a class="btn ghost" href="#studio" data-tab="book">Book Private Viewing</a></div>`;
+    dlg().showModal();const vp=$("#vp");
+    $("#vCopy").onclick=async()=>{if(!(await copy(Catalogue.waMsg(x),"Message copied")))toast("Copy not available. Use the WhatsApp button instead.")};
+    $("#zi").onclick=()=>zoom(1.4);$("#zo").onclick=()=>zoom(1/1.4);$("#zr").onclick=()=>{sc=1;tx=ty=0;apply()};
+    vp.addEventListener("wheel",e=>{e.preventDefault();const r=vp.getBoundingClientRect();zoom(e.deltaY<0?1.15:1/1.15,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+    vp.addEventListener("dblclick",e=>{const r=vp.getBoundingClientRect();sc>1?(sc=1,tx=ty=0,apply()):zoom(2.2,e.clientX-r.left,e.clientY-r.top)});
+    vp.addEventListener("pointerdown",e=>{if(sc===1)return;drag={x:e.clientX-tx,y:e.clientY-ty};vp.setPointerCapture(e.pointerId);vp.classList.add("drag")});
+    vp.addEventListener("pointermove",e=>{if(!drag)return;tx=e.clientX-drag.x;ty=e.clientY-drag.y;apply()});
+    const end=()=>{drag=null;vp.classList.remove("drag")};vp.addEventListener("pointerup",end);vp.addEventListener("pointercancel",end);
+    vp.tabIndex=0;vp.setAttribute("aria-label","Zoomable photo. Use plus, minus and arrow keys.");
+    vp.addEventListener("keydown",e=>{const k=e.key;if(k==="+"||k==="="){zoom(1.4)}else if(k==="-"){zoom(1/1.4)}else if(k==="0"){sc=1;tx=ty=0;apply()}else if(sc>1&&k.startsWith("Arrow")){e.preventDefault();const d=40;if(k==="ArrowLeft")tx+=d;if(k==="ArrowRight")tx-=d;if(k==="ArrowUp")ty+=d;if(k==="ArrowDown")ty-=d;apply()}})}
+  return{open}
+})();
+
+/* ============ studio: tabs and calculators ============ */
+const Studio=(()=>{
+  const TABS=["est","old","save","book","custom","locker"];
+  const today=()=>stamp().replace(/ IST$/,"");
+  function setTab(t){$$("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));TABS.forEach(k=>$("#p-"+k).hidden=k!==t)}
+  function goTab(t){setTab(t);if($("#dlg").open)$("#dlg").close();$("#studio").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}
+  const receipt=(title,rows,label,total,msg,note,extra="")=>`<div class="receipt"><h4>${title}</h4><small>${label}</small><div class="big">${total}</div>${rows.map(r=>`<div class="ln${r[2]?" em":""}"><span>${r[0]}</span><span>${r[1]}</span></div>`).join("")}<p class="note">${note}</p>${extra}<div class="rbtns"><a class="btn wa" target="_blank" rel="noopener noreferrer" href="${waLink(msg)}">Send Receipt on WhatsApp</a></div></div>`;
+  function est(){const k=$("#eP").value,w=num($("#eW").value,.1,5000,10),m=num($("#eM").value,3,25,12);$("#eMv").textContent=m+"%";
+    const g=w*Rates.r[k],mk=g*m/100,gst=(g+mk)*GST,t=g+mk+gst;
+    $("#eOut").innerHTML=receipt("Gold value estimate",[[`Gold ${k}K · ${w} g at ${inr(Rates.r[k])}/g`,inr(g)],[`Making charges (${m}%)`,inr(mk)],["GST (3%)",inr(gst)]],today(),inr(t),`Hello Aurelia, here is my gold estimate.\n${k}K · ${w} g at ${inr(Rates.r[k])}/g: ${inr(g)}\nMaking (${m}%): ${inr(mk)}\nGST 3%: ${inr(gst)}\nTotal: ${inr(t)}\nPlease confirm.`,"Stone cost is additional. The final price is confirmed at the showroom.")}
+  function fillTargets(){const s=$("#oT");if(!s)return;const v=s.value;s.innerHTML=`<option value="">No piece, show credit only</option>`+Catalogue.ITEMS.map(i=>`<option value="${i.code}">${i.code} · ${esc(i.name)} · ${inr(Catalogue.price(i).tot)}</option>`).join("");s.value=v||"";old()}
+  function old(){const k=$("#oP").value,w=num($("#oW").value,.1,5000,10),d=num($("#oD").value,0,10,3);$("#oDv").textContent=d+"%";
+    const pure=w*Rates.r[k],cut=pure*d/100,net=pure-cut,c24=w*Rates[24]*0,fine=(w*k/24).toFixed(2),tgt=Catalogue.get($("#oT").value);
+    const rows=[[`${w} g at ${k}K is ${fine} g of pure gold`,""],[`Value at today's ${k}K rate (${inr(Rates.r[k])}/g)`,inr(pure)],[`Melting and handling deduction (${d}%)`,"−"+inr(cut)],["Estimated credit",inr(net),1]].filter(r=>r[1]!=="");
+    let extra=OLD_NOTES,msg=`Hello Aurelia, I would like to exchange old gold.\n${k}K · ${w} g at ${inr(Rates.r[k])}/g: ${inr(pure)}\nDeduction (${d}%): −${inr(cut)}\nEstimated credit: ${inr(net)}`;
+    if(tgt){const p=Catalogue.price(tgt).tot,bal=Math.max(0,p-net);rows.push([`New piece ${tgt.code}, ${esc(tgt.name)}`,inr(p)],["Balance payable",inr(bal),1]);msg+=`\nToward ${tgt.code} (${tgt.name}): ${inr(p)}\nBalance payable: ${inr(bal)}`}
+    $("#oOut").innerHTML=receipt("Old gold exchange",rows,today(),inr(net),msg+"\nPlease confirm a time to visit.","Final value is set after a purity test at the showroom.",extra)}
+  function sav(){const a=num($("#sA").value,1000,50000,5000),n=$("#sN").value.trim()||"a customer",d=Math.round(num($("#sD").value,1,28,5));$("#sAv").textContent=inr(a);
+    const g=a*12/Rates.r[22],suf=(d%100>=11&&d%100<=13)?"th":["th","st","nd","rd"][d%10]||"th";
+    $("#sOut").innerHTML=receipt("11+1 savings plan",[["Instalments you pay (11 months)",inr(a*11)],["Illustrative Aurelia contribution (month 12)",inr(a)],["Maturity value, jewellery credit",inr(a*12),1],["Indicative gold at today's 22K rate",g.toFixed(2)+" g"],["Monthly reminder",`The ${d}${suf} of every month`]],"Maturity projection",inr(a*12),`Hello Aurelia, I am ${n} and would like to know more about the 11+1 Gold Savings Scheme at ${inr(a)} per month. Please share the next steps.`,"Illustrative only. Read Terms and Disclosures before enrolling.")}
+
+  /* private viewing */
+  let bSum="";
+  function slots(){$("#bSlots").innerHTML=["11:00 AM","12:30 PM","2:00 PM","4:00 PM","6:00 PM","7:30 PM"].map((t,i)=>`<label><input type="radio" name="slot" value="${t}" ${i==1?"checked":""}><span>${t}</span></label>`).join("");
+    const t=ist().date;$("#bDate").min=t;$("#bDate").value=t<=ist().date?nextDay(t):t}
+  function nextDay(d){const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+1);return x.toISOString().slice(0,10)}
+  function book(e){e.preventDefault();const d=$("#bDate").value,nm=$("#bName").value.trim(),err=$("#bErr");err.textContent="";
+    if(!d){err.textContent="Please choose a date.";return}
+    if(d<ist().date){err.textContent="That date has passed. Please choose today or a later date.";$("#bDate").focus();return}
+    if(!nm){err.textContent="Please enter your name.";$("#bName").focus();return}
+    const f=new FormData(e.target),s=f.get("slot"),m=f.get("mode"),c=$("#bCat").value;
+    if(d===ist().date){const [h,mi,ap]=s.match(/(\d+):(\d+) (AM|PM)/).slice(1);let mins=(+h%12+(ap==="PM"?12:0))*60+ +mi;if(mins<=ist().mins){err.textContent="That slot has already passed today. Please choose a later slot.";return}}
+    bSum=`Private viewing request\nName: ${nm}\nFormat: ${m}\nDate: ${fmtDate(d)}\nTime: ${s} IST\nCategory: ${c}\nShowroom: Aurelia, Tower Chowk, Darbhanga, Bihar`;
+    $("#bOut").innerHTML=`<div class="receipt"><h4>Your appointment</h4>${[["Name",nm],["Format",m],["Date",fmtDate(d)],["Time",s+" IST"],["Category",c]].map(r=>`<div class="ln"><span>${r[0]}</span><span>${esc(r[1])}</span></div>`).join("")}<p class="note">Copy the summary or send it to the showroom to receive confirmation.</p><div class="rbtns"><button class="btn ghost" id="bCopy" type="button">Copy summary</button><a class="btn wa" target="_blank" rel="noopener noreferrer" href="${waLink("Hello Aurelia, I would like to book a private viewing.\n"+bSum)}">Send on WhatsApp</a></div></div>`;
+    $("#bCopy").onclick=async()=>{if(!(await copy(bSum,"Summary copied"))){const t=document.createElement("textarea");t.className="json";t.value=bSum;$("#bOut .receipt").appendChild(t);t.select();toast("Select and copy the text")}}}
+
+  /* custom design */
+  let imgUrl=null,imgName="";
+  function cust(){const t=$("#cT").value,b=$("#cB").value,n=$("#cN").value.trim();
+    const rows=[["Piece",t],["Budget",b?inr(+b):"To be discussed"],["Reference image",imgName||"None attached"]];
+    $("#cSum").innerHTML=`<h4>Quote request</h4>${rows.map(r=>`<div class="ln"><span>${r[0]}</span><span>${esc(r[1])}</span></div>`).join("")}<p class="note">${n?esc(n):"Add notes about stones, weight and occasion."}</p>`;
+    $("#cGo").href=waLink(`Hello Aurelia, I would like a custom ${t}.\nBudget: ${b?inr(+b):"to be discussed"}\nNotes: ${n||"none"}\n${imgName?"I will share the reference image ("+imgName+") in this chat.":""}`)}
+  function removeImg(){if(imgUrl)URL.revokeObjectURL(imgUrl);imgUrl=null;imgName="";$("#cF").value="";$("#cPrev").innerHTML="<p>Your reference image will appear here.</p>";cust()}
+  function pickImg(e){const f=e.target.files[0],err=$("#cErr");err.textContent="";if(!f)return;
+    if(!["image/jpeg","image/png","image/webp"].includes(f.type)){err.textContent="Please choose a JPG, PNG or WebP image.";e.target.value="";return}
+    if(f.size>5*1024*1024){err.textContent=`That image is ${(f.size/1048576).toFixed(1)} MB. The limit is 5 MB.`;e.target.value="";return}
+    if(imgUrl)URL.revokeObjectURL(imgUrl);imgUrl=URL.createObjectURL(f);imgName=f.name.slice(0,60);
+    $("#cPrev").innerHTML=`<img alt="Your reference image" src="${imgUrl}"><button class="btn ghost sm" id="cRm" type="button">Remove image</button>`;$("#cRm").onclick=removeImg;cust()}
+
+  function refresh(){est();old();sav()}
+  function init(){
+    $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setTab(b.dataset.t)});
+    document.addEventListener("click",e=>{const a=e.target.closest("[data-tab]");if(!a)return;e.preventDefault();goTab(a.dataset.tab)});
+    ["eP","eW","eM"].forEach(i=>$("#"+i).addEventListener("input",est));
+    ["r24","rS"].forEach(i=>$("#"+i).addEventListener("change",Rates.override));$("#rReset").addEventListener("click",Rates.reset);
+    ["oP","oW","oD","oT"].forEach(i=>$("#"+i).addEventListener("input",old));
+    ["sA","sD","sN"].forEach(i=>$("#"+i).addEventListener("input",sav));
+    slots();$("#bForm").addEventListener("submit",book);$("#bDate").addEventListener("input",()=>{$("#bErr").textContent=$("#bDate").value&&$("#bDate").value<ist().date?"That date has passed. Please choose today or a later date.":""});
+    ["cT","cB","cN"].forEach(i=>$("#"+i).addEventListener("input",cust));$("#cF").addEventListener("change",pickImg);
+    cust();refresh()}
+  return{init,refresh,fillTargets,goTab}
+})();
+
+/* ============ locker ============ */
+const Locker=(()=>{
+  const uid=()=>"d"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const L=()=>Store.get().locker;
+  function render(){const f=$("#lF").value,rows=L().filter(d=>!f||d.type===f);
+    $("#vault").innerHTML=rows.length?rows.map(d=>`<li><span><b>${esc(d.name)}</b><br><small class="note">${esc(d.type)}${d.number?" · No. "+esc(d.number):""}${d.huid?" · HUID "+esc(d.huid):""}</small></span><span class="acts2"><button class="btn ghost sm" data-e="${d.id}">Edit</button><button class="btn ghost sm" data-d="${d.id}">Delete</button></span></li>`).join(""):`<li><span class="note">No documents${f?" of this type":""} yet.</span></li>`}
+  function clearForm(){$("#lId").value="";$("#lN").value="";$("#lNo").value="";$("#lH").value="";$("#lGo").textContent="Add to Locker";$("#lCancel").hidden=true;$("#lErr").textContent=""}
+  function saveDoc(){const name=$("#lN").value.trim(),err=$("#lErr");err.textContent="";if(!name){err.textContent="Enter a document name.";$("#lN").focus();return}
+    const hu=$("#lH").value.trim().toUpperCase();if(hu&&!/^[A-Z0-9]{6}$/.test(hu)){err.textContent="HUID must be 6 letters or digits.";$("#lH").focus();return}
+    const id=$("#lId").value,d={id:id||uid(),name:name.slice(0,80),type:$("#lT").value,number:$("#lNo").value.trim().slice(0,40),huid:hu,added:id?(L().find(x=>x.id===id)||{}).added:new Date().toISOString()};
+    const arr=L();const i=arr.findIndex(x=>x.id===id);if(i>=0)arr[i]=d;else arr.push(d);Store.save();clearForm();render();toast(i>=0?"Document updated":"Added to locker")}
+  function exportJson(){const j=JSON.stringify({app:"aurelia-locker",version:2,documents:L()},null,2);$("#lJson").value=j;$("#lJson").select();copy(j,"Backup copied")}
+  function importJson(text){const err=$("#lErr");err.textContent="";let o;try{o=JSON.parse(text)}catch(e){err.textContent="That is not valid JSON.";return}
+    const docs=Array.isArray(o)?o:o&&o.documents;if(!Array.isArray(docs)){err.textContent="No documents found in this backup.";return}
+    const ok=docs.map(d=>({id:typeof d.id==="string"?d.id:uid(),name:d&&d.name,type:d&&d.type,number:d&&typeof d.number==="string"?d.number:"",huid:d&&typeof d.huid==="string"?d.huid.toUpperCase().slice(0,6):"",added:d&&typeof d.added==="string"?d.added:""})).filter(d=>typeof d.name==="string"&&d.name&&typeof d.type==="string");
+    if(!ok.length){err.textContent="No valid documents found in this backup.";return}
+    const have=new Set(L().map(d=>d.id));let add=0;ok.forEach(d=>{if(!have.has(d.id)){L().push({...d,name:d.name.slice(0,80),type:d.type.slice(0,40),number:d.number.slice(0,40)});add++}});Store.save();render();toast(`Imported ${add} of ${ok.length}`)}
+  function init(){render();
+    $("#lGo").addEventListener("click",saveDoc);$("#lCancel").addEventListener("click",clearForm);$("#lF").addEventListener("input",render);
+    $("#vault").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+      if(b.dataset.d){const a=L(),i=a.findIndex(x=>x.id===b.dataset.d);if(i>=0)a.splice(i,1);Store.save();render();toast("Document deleted")}
+      if(b.dataset.e){const d=L().find(x=>x.id===b.dataset.e);if(!d)return;$("#lId").value=d.id;$("#lN").value=d.name;$("#lT").value=d.type;$("#lNo").value=d.number;$("#lH").value=d.huid||"";$("#lGo").textContent="Save changes";$("#lCancel").hidden=false;$("#lN").focus()}});
+    $("#lExp").addEventListener("click",exportJson);$("#lImp").addEventListener("click",()=>importJson($("#lJson").value));
+    $("#lFile").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;if(f.size>1048576){$("#lErr").textContent="Backup files must be under 1 MB.";return}const r=new FileReader();r.onload=()=>importJson(String(r.result));r.readAsText(f);e.target.value=""})}
+  return{init}
+})();
+
+/* ============ hero slider ============ */
+const Hero=(()=>{
+  let i=0,t=null,hold=false;
+  const sl=()=>$$(".slide"),dt=()=>$$(".dots button");
+  function go(n){const s=sl();if(!s.length)return;i=(n+s.length)%s.length;s.forEach((e,k)=>{e.classList.toggle("on",k===i);e.setAttribute("aria-hidden",String(k!==i))});dt().forEach((d,k)=>d.setAttribute("aria-current",String(k===i)))}
+  function stop(){clearInterval(t)}
+  function start(){stop();if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;t=setInterval(()=>{if(!hold&&!document.hidden)go(i+1)},6000)}
+  function init(){const a=$("#arch");
+    $("#hPrev").addEventListener("click",()=>{go(i-1);start()});$("#hNext").addEventListener("click",()=>{go(i+1);start()});
+    dt().forEach((d,k)=>d.addEventListener("click",()=>{go(k);start()}));
+    a.addEventListener("mouseenter",()=>hold=true);a.addEventListener("mouseleave",()=>hold=false);a.addEventListener("focusin",()=>hold=true);a.addEventListener("focusout",()=>hold=false);
+    let x0=null;a.addEventListener("pointerdown",e=>{x0=e.clientX});a.addEventListener("pointerup",e=>{if(x0==null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>45){go(i+(dx<0?1:-1));start()}});
+    a.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){go(i-1);start()}if(e.key==="ArrowRight"){go(i+1);start()}});
+    go(0);start()}
+  return{init,go}
+})();
+
+/* ============ showroom status, countdown, theme, reveal, menus ============ */
+const UI=(()=>{
+  function status(){const n=ist().mins,el=$("#status"),open=n>=HOURS.open&&n<HOURS.close;el.className="status"+(open?" open":"");
+    el.textContent=open?"Open now · Closes at 8:30 PM":(n<HOURS.open?"Closed · Opens at 11:00 AM":"Closed · Opens tomorrow at 11:00 AM")}
+  function tick(){const d=Math.max(0,LAUNCH-Date.now());$("#cdD").textContent=Math.floor(d/864e5);$("#cdH").textContent=Math.floor(d%864e5/36e5);$("#cdM").textContent=Math.floor(d%36e5/6e4);$("#cdS").textContent=Math.floor(d%6e4/1e3)}
+  function theme(t){if(!THEMES.includes(t))t="ivory";document.documentElement.setAttribute("data-theme",t);$$("#themes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===t));const s=Store.get();s.theme=t;Store.save()}
+  function reveal(){if(!("IntersectionObserver" in window)){$$("[data-r]").forEach(e=>e.classList.add("in"));return}
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});$$("[data-r]").forEach(e=>io.observe(e))}
+  const goTo=sel=>{const e=$(sel);if(e)e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
+  function mainMenu(btn){Menu.show(btn,[
+    {label:"Browse collections",icon:ICON.go,fn:()=>goTo("#collections")},
+    {label:"Full catalogue",icon:ICON.go,fn:()=>goTo("#catalogue")},
+    {label:"Gold estimator",hint:"Value at today's rate",icon:ICON.go,fn:()=>Studio.goTab("est")},
+    {label:"Old gold exchange",icon:ICON.go,fn:()=>Studio.goTab("old")},
+    {label:"11+1 savings scheme",icon:ICON.go,fn:()=>Studio.goTab("save")},
+    {label:"Private viewing",icon:ICON.cal,fn:()=>Studio.goTab("book")},
+    {label:"Custom design",icon:ICON.go,fn:()=>Studio.goTab("custom")},
+    {label:"Digital locker",icon:ICON.go,fn:()=>Studio.goTab("locker")},
+    {sep:1},
+    {label:"Showroom and directions",icon:ICON.go,fn:()=>goTo("#showroom")},
+    {label:"Call the showroom",hint:PHONE,icon:ICON.phone,href:"tel:+919818082060"},
+    {label:"Chat on WhatsApp",icon:ICON.chat,href:waLink("Hello Aurelia, I would like to enquire about your collection.")},
+    {sep:1},
+    {label:"Exchange and pricing terms",icon:ICON.info,fn:()=>$("#terms").showModal()},
+    {label:"Privacy and demo disclaimer",icon:ICON.info,fn:()=>$("#priv").showModal()}])}
+  function openFromHash(){const m=/^#(au-\d+)$/i.exec(location.hash);if(m&&Catalogue.get(m[1].toUpperCase())&&!$("#dlg").open)Viewer.open(m[1].toUpperCase())}
+  function init(){document.documentElement.classList.add("js");
+    theme(Store.get().theme);$("#themes").addEventListener("click",e=>{const b=e.target.closest("button");if(b)theme(b.dataset.t)});
+    status();setInterval(status,60000);tick();setInterval(tick,1000);
+    $("#waMain").href=waLink("Hello Aurelia, I would like to enquire about your collection.");
+    $("#waShop").href=waLink("Hello Aurelia, I would like to visit the showroom. Please share the best time.");
+    Menu.init();$("#moreBtn").addEventListener("click",e=>mainMenu(e.currentTarget));
+    document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const v=b.dataset.copy;if(!(await copy(v,"Number copied")))toast("Number: "+v)});
+    $$("dialog").forEach(d=>{d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-close]"))d.close()})});
+    $("#dlg").addEventListener("close",()=>{if(/^#au-\d+$/i.test(location.hash)){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}});
+    $("#privBtn").addEventListener("click",()=>$("#priv").showModal());$("#termsBtn").addEventListener("click",()=>$("#terms").showModal());$("#termsBtn2").addEventListener("click",()=>$("#terms").showModal());
+    document.addEventListener("click",e=>{const a=e.target.closest("[data-cat]");if(!a)return;e.preventDefault();Catalogue.setCat(a.dataset.cat,true)});
+    document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]:not([data-tab]):not([data-cat])');if(!a)return;const h=a.getAttribute("href");if(h.length>1&&!/^#au-/i.test(h)&&$(h)){e.preventDefault();goTo(h)}});
+    $$("img").forEach(i=>{if(i.complete&&i.naturalWidth===0)imgFallback(i)});addEventListener("hashchange",openFromHash);Hero.init();reveal();openFromHash()}
+  return{init}
+})();
+
+/* ============ boot ============ */
+Store.load();Rates.init();Catalogue.init();Studio.init();Locker.init();UI.init();
+</script>
